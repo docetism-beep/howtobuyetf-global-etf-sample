@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "HowToBuyETF Global ETF Sample Dataset (50 ETFs)"
+abstract: "A fixed 50-ETF sample of the HowToBuyETF global ETF database: 20 US-listed ETFs, 20 UCITS substitutes for the same exposures, and 10 Asia-Pacific / European listings, plus up to 5 cross-market alternatives per ETF with match_reason and ter_diff."
+version: "2026-12"
+date-released: "2026-12-20"
+authors:
+  - family-names: "Zhang"
+    given-names: "Haiming"
+    alias: "HowToBuyETF"
+    website: "https://howtobuyetf.com"
+repository-code: "https://github.com/docetism-beep/howtobuyetf-global-etf-sample"
+url: "https://howtobuyetf.com/api.php"
+license: "other"
+license-url: "https://howtobuyetf.com/pricing.php"
+keywords:
+  - "ETF"
+  - "UCITS"
+  - "dataset"
+  - "sample-data"
+  - "finance"
+  - "MCP"

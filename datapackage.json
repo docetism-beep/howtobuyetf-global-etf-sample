@@ -1,0 +1,73 @@
+{
+  "profile": "data-package",
+  "name": "howtobuyetf-global-etf-sample",
+  "title": "HowToBuyETF Global ETF Sample Dataset (50 ETFs)",
+  "description": "A fixed 50-ETF sample of the HowToBuyETF global ETF database: 20 US-listed ETFs, 20 UCITS substitutes for the same exposures, and 10 Asia-Pacific / European listings, plus up to 5 cross-market alternatives per ETF with match_reason and ter_diff. Derived fields are flagged in estimated_fields; missing values are null in JSON and blank in CSV.",
+  "version": "2026-12",
+  "created": "2026-12-20",
+  "homepage": "https://howtobuyetf.com/api.php",
+  "keywords": [
+    "ETF",
+    "ETFs",
+    "UCITS",
+    "dataset",
+    "sample-data",
+    "finance",
+    "investing",
+    "MCP"
+  ],
+  "licenses": [
+    {
+      "name": "OTHER",
+      "title": "HowToBuyETF sample data license",
+      "path": "https://howtobuyetf.com/pricing.php"
+    }
+  ],
+  "sources": [
+    {
+      "title": "HowToBuyETF Open Platform API",
+      "path": "https://howtobuyetf.com/api/v1"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "HowToBuyETF",
+      "path": "https://howtobuyetf.com"
+    }
+  ],
+  "resources": [
+    {
+      "name": "sample-etfs-csv",
+      "title": "Sample ETFs (CSV)",
+      "path": "sample_etfs.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8-bom",
+      "dialect": {
+        "delimiter": ",",
+        "header": true,
+        "quoteChar": "\"",
+        "doubleQuote": true
+      },
+      "schema": {
+        "path": "schema.json"
+      }
+    },
+    {
+      "name": "sample-etfs-json",
+      "title": "Sample ETFs (JSON)",
+      "path": "sample_etfs.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "sample-alternatives-json",
+      "title": "Sample alternatives (JSON)",
+      "path": "sample_alternatives.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8"
+    }
+  ]
+}

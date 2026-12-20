@@ -2,7 +2,110 @@
   <img src="https://howtobuyetf.com/assets/etflogo.png" alt="HowToBuyETF logo" width="110" height="110">
 </p>
 
-<h1 align="center">HowToBuyETF — Global ETF Sample Dataset (50 ETFs)</h1>
+<h1 align="center">HowToBuyETF — Global ETF MCP Server &amp; Data API</h1>
+
+<p align="center">
+  Hosted MCP server (<code>https://howtobuyetf.com/mcp</code>) and a 16-endpoint read-only ETF Data API
+  covering 11,500+ active ETFs across the US, UCITS and Asia-Pacific markets —
+  with a 50-ETF sample dataset in this repository.
+</p>
+
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-green?style=flat-square" alt="License: MIT"></a>
+  <a href="https://registry.modelcontextprotocol.io/v0.1/servers?search=howtobuyetf"><img src="https://img.shields.io/badge/MCP%20Registry-com.howtobuyetf%2Fetf--data-4f39f5?style=flat-square" alt="Official MCP Registry: com.howtobuyetf/etf-data"></a>
+  <a href="https://glama.ai/mcp/connectors/com.howtobuyetf/etf-data"><img src="https://img.shields.io/badge/Glama-listed-00bd7c?style=flat-square" alt="Listed on Glama"></a>
+  <a href="sample_etfs.csv"><img src="https://img.shields.io/badge/Dataset-50%20ETFs-18181b?style=flat-square" alt="Dataset: 50 ETFs"></a>
+  <a href="https://howtobuyetf.com/api.php"><img src="https://img.shields.io/badge/API-16%20endpoints-18181b?style=flat-square" alt="API: 16 endpoints"></a>
+</p>
+
+<p align="center">
+  <a href="https://howtobuyetf.com/mcp-server.php">MCP Server</a> ·
+  <a href="https://howtobuyetf.com/api.php">API Docs</a> ·
+  <a href="https://howtobuyetf.com/pricing.php">Pricing</a> ·
+  <a href="https://howtobuyetf.com/api/v1">API Base</a> ·
+  <a href="https://howtobuyetf.com">howtobuyetf.com</a>
+</p>
+
+---
+
+## At a glance
+
+| | |
+|---|---|
+| **MCP endpoint** | `POST https://howtobuyetf.com/mcp` (Streamable HTTP, JSON-RPC 2.0) |
+| **MCP auth** | `Authorization: Bearer <HowToBuyETF API key>` (or `X-API-Key`) |
+| **MCP contents** | 8 tools + 2 resources; every tool call maps to one upstream API call on your own key |
+| **REST API** | `https://howtobuyetf.com/api/v1` — 16 read-only GET endpoints, Bearer token, ETag caching |
+| **Sample dataset** | 50 ETFs (20 US-listed + 20 UCITS substitutes + 10 Asia-Pacific / Europe) + alternatives |
+| **Snapshot date** | 2026-12-20 |
+
+**Contents:** [Connect via MCP](#connect-via-mcp) · [MCP tools & resources](#mcp-tools--resources) · [Sample files](#sample-files) · [Fields & provenance](#fields--provenance) · [Coverage snapshot](#coverage-snapshot-2026-12-20) · [Known gaps](#known-gaps) · [Get the full dataset](#get-the-full-dataset) · [License](#license)
+
+---
+
+## Connect via MCP
+
+HowToBuyETF runs a **hosted, remote MCP server** — nothing to install or self-host.
+Point any MCP-capable client at the endpoint and pass your HowToBuyETF API key.
+
+**Claude Code**
+
+```bash
+claude mcp add howtobuyetf --transport http https://howtobuyetf.com/mcp \
+  --header "Authorization: Bearer <your_api_key>"
+```
+
+**JSON config (Claude Desktop, Cursor, Cline, Windsurf and other `mcpServers`-style clients)**
+
+```json
+{
+  "mcpServers": {
+    "howtobuyetf": {
+      "type": "http",
+      "url": "https://howtobuyetf.com/mcp",
+      "headers": { "Authorization": "Bearer <your_api_key>" }
+    }
+  }
+}
+```
+
+- **Protocol versions:** `2025-06-18` (default), `2025-03-26`, `2024-11-05`.
+- **Billing:** the MCP layer is free — calls use your own HowToBuyETF API key and count against your plan quota.
+- **Discovery:** official MCP Registry name [`com.howtobuyetf/etf-data`](https://registry.modelcontextprotocol.io/v0.1/servers?search=howtobuyetf) · [Glama listing](https://glama.ai/mcp/connectors/com.howtobuyetf/etf-data) · [MCP server page](https://howtobuyetf.com/mcp-server.php).
+- **API key:** [howtobuyetf.com/pricing.php](https://howtobuyetf.com/pricing.php) or [api-signup.php](https://howtobuyetf.com/api-signup.php) (plans start at $29/month; a 30-day integration key is available on request).
+
+Example prompts that work out of the box:
+
+- “Compare SPY, VOO and IVV on cost and risk metrics.”
+- “Which UCITS ETF is a cheaper alternative to VOO?”
+- “I'm a UK resident using IBKR with a Stocks &amp; ISA — screen ETFs for me.”
+- “What are the top-10 holdings and sector exposure of QQQ?”
+
+---
+
+## MCP tools & resources
+
+| Tool | What it does |
+|---|---|
+| `search_etfs` | Search or filter the global ETF directory by keyword, region, domicile, asset class, currency, UCITS status, TER or AUM |
+| `screen_etfs` | Six-layer screening funnel: residency &amp; tax status, broker reachability, account type, share structure, budget, factor — ranked by net holding cost |
+| `get_etf` | Full fund profile (identity, issuer, TER, AUM, yield, fee percentile, price provenance); optionally append the NAV series |
+| `compare_etfs` | Compare 2–50 ETFs in one call, with optional cost and risk sections |
+| `get_etf_performance` | Returns, volatility, max drawdown, Sharpe, Sortino, Calmar, beta, alpha, capture ratios, TTM yield |
+| `get_etf_alternatives` | Cross-market substitutes (e.g. UCITS vs US-listed) ranked by match tier, with `ter_diff` |
+| `get_etf_holdings` | Latest top-10 holdings snapshot plus derived sector / country exposure |
+| `get_issuer` | Asset manager profile and its ETFs, or issuer search |
+
+| Resource URI | What it returns |
+|---|---|
+| `howtobuyetf://meta/enums` | Allowed values and row counts for the filter dimensions |
+| `howtobuyetf://methodology` | Data sourcing, conventions, return/risk formulas, missing-value semantics (does not consume quota) |
+
+Missing values are `null` in API responses and MCP tool output — never guessed or zero-filled.
+
+---
+
+## Sample files
 
 A clean, ready-to-inspect sample of the HowToBuyETF global ETF database: **20 US-listed ETFs**,
 **20 UCITS substitutes** for the same exposures, and **10 Asia-Pacific / European listings**.
@@ -11,15 +114,13 @@ A clean, ready-to-inspect sample of the HowToBuyETF global ETF database: **20 US
 - **Source:** HowToBuyETF Open Platform API (`https://howtobuyetf.com/api/v1`)
 - **Records:** 50 ETFs + 50 alternative-product sets
 
----
-
-## Files
-
 | File | Size | What it is |
 |---|---:|---|
 | [`sample_etfs.csv`](sample_etfs.csv) | 50 rows × 40 columns | Flat table of the 50 ETFs (UTF-8 with BOM, opens cleanly in Excel and pandas) |
 | [`sample_etfs.json`](sample_etfs.json) | 50 objects + metadata | Same 50 ETFs with typed values, nested `estimated_fields`, and dataset metadata |
 | [`sample_alternatives.json`](sample_alternatives.json) | 50 objects × up to 5 alternatives | Cheaper / substitute products per ETF with `match_reason` and `ter_diff` |
+| [`datapackage.json`](datapackage.json) | Frictionless descriptor | Machine-readable package metadata for the three files above |
+| [`schema.json`](schema.json) | Frictionless Table Schema | Column types and constraints for `sample_etfs.csv` |
 
 The 50-product universe is fixed so snapshots stay comparable over time.
 
@@ -159,6 +260,8 @@ Measured on the live database; denominators are active ETFs
 
 ## Get the full dataset
 
+- **MCP server (remote, hosted)** — 8 tools + 2 resources over Streamable HTTP:
+  <https://howtobuyetf.com/mcp> · overview: <https://howtobuyetf.com/mcp-server.php>
 - **Open Platform API** — 16 read-only endpoints, Bearer-token auth, ETag caching, incremental
   sync: <https://howtobuyetf.com/api.php>
   Plans start at **$29/month**; a 30-day integration key is available on request.
@@ -170,11 +273,13 @@ Measured on the live database; denominators are active ETFs
 
 ## License
 
-Repository contents (README, sample files) are released under the [MIT License](LICENSE).
-The sample data is provided for evaluation and integration testing: you may use it in your own
-product with attribution to **HowToBuyETF** (link back to <https://howtobuyetf.com>).
-Redistributing the raw data as a standalone dataset, mirroring the full database, or reselling
-it requires separate written permission — see the license boundaries on
+The README, schema/package descriptors and validation scripts are released under the
+[MIT License](LICENSE). The **sample data files** (`sample_etfs.csv`, `sample_etfs.json`,
+`sample_alternatives.json`) are provided for evaluation and integration testing: you may use
+them in your own product with attribution to **HowToBuyETF** (link back to
+<https://howtobuyetf.com>). Redistributing the raw data as a standalone dataset, mirroring the
+full database, or reselling it requires separate written permission — see
+[DATA_NOTICE.md](DATA_NOTICE.md) and the license boundaries on
 <https://howtobuyetf.com/pricing.php>.
 
 **Not investment advice.** Data is aggregated from public sources and may be delayed or contain
