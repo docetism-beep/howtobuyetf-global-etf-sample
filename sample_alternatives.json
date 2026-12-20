@@ -1,0 +1,3068 @@
+{
+  "meta": {
+    "dataset": "howtobuyetf-global-etf-sample-alternatives",
+    "source": "HowToBuyETF Open Platform API — https://howtobuyetf.com/api/v1",
+    "generated_at": "2026-12-20T11:42:38+08:00",
+    "as_of": "2026-12-20",
+    "count": 50,
+    "limit_per_ticker": 5,
+    "match_order": "same_index -> category_region -> category; sorted by fee then AUM",
+    "notes": [
+      "match_reason explains the basis: same_index (same tracking index), category_region (same category and region), category (same category only).",
+      "ter_diff is the fee difference against the queried product in percentage points (negative = cheaper alternative).",
+      "Products without a recorded tracking index fall back to category matching."
+    ]
+  },
+  "data": [
+    {
+      "sample_group": "us_listed",
+      "ticker": "VOO",
+      "name": "Vanguard S&P 500 ETF",
+      "domicile": "US",
+      "tracking_index": "S&P 500",
+      "matched_by_index": true,
+      "count": 5,
+      "alternatives": [
+        {
+          "ticker": "BSPGX",
+          "slug": "bspgx",
+          "name": "iShares S&P 500 Index Fund",
+          "ter": 0.01,
+          "aum_usd": 23693377088,
+          "match_reason": "same_index",
+          "ter_diff": -0.02,
+          "url": "https://howtobuyetf.com/how-to-buy/bspgx"
+        },
+        {
+          "ticker": "SPYM",
+          "slug": "spym",
+          "name": "State Street SPDR Portfolio S&P 500 ETF",
+          "ter": 0.02,
+          "aum_usd": 183884870000,
+          "match_reason": "same_index",
+          "ter_diff": -0.01,
+          "url": "https://howtobuyetf.com/how-to-buy/spym"
+        },
+        {
+          "ticker": "IVV",
+          "slug": "ivv",
+          "name": "iShares Core S&P 500 ETF",
+          "ter": 0.03,
+          "aum_usd": 879624432980,
+          "match_reason": "same_index",
+          "ter_diff": 0,
+          "url": "https://howtobuyetf.com/how-to-buy/ivv"
+        },
+        {
+          "ticker": "WFSPX",
+          "slug": "wfspx",
+          "name": "iShares S&P 500 Index Fund",
+          "ter": 0.03,
+          "aum_usd": 21198365492,
+          "match_reason": "same_index",
+          "ter_diff": 0,
+          "url": "https://howtobuyetf.com/how-to-buy/wfspx"
+        },
+        {
+          "ticker": "IE00B6YX5C33",
+          "slug": "ie00b6yx5c33",
+          "name": "State Street SPDR S&P 500 UCITS ETF USD Unhedged (Dist)",
+          "ter": 0.03,
+          "aum_usd": 20858040000,
+          "match_reason": "same_index",
+          "ter_diff": 0,
+          "url": "https://howtobuyetf.com/how-to-buy/ie00b6yx5c33"
+        }
+      ]
+    },
+    {
+      "sample_group": "us_listed",
+      "ticker": "IVV",
+      "name": "iShares Core S&P 500 ETF",
+      "domicile": "US",
+      "tracking_index": "S&P 500",
+      "matched_by_index": true,
+      "count": 5,
+      "alternatives": [
+        {
+          "ticker": "BSPGX",
+          "slug": "bspgx",
+          "name": "iShares S&P 500 Index Fund",
+          "ter": 0.01,
+          "aum_usd": 23693377088,
+          "match_reason": "same_index",
+          "ter_diff": -0.02,
+          "url": "https://howtobuyetf.com/how-to-buy/bspgx"
+        },
+        {
+          "ticker": "SPYM",
+          "slug": "spym",
+          "name": "State Street SPDR Portfolio S&P 500 ETF",
+          "ter": 0.02,
+          "aum_usd": 183884870000,
+          "match_reason": "same_index",
+          "ter_diff": -0.01,
+          "url": "https://howtobuyetf.com/how-to-buy/spym"
+        },
+        {
+          "ticker": "VOO",
+          "slug": "voo",
+          "name": "Vanguard S&P 500 ETF",
+          "ter": 0.03,
+          "aum_usd": 1000000000000,
+          "match_reason": "same_index",
+          "ter_diff": 0,
+          "url": "https://howtobuyetf.com/how-to-buy/voo"
+        },
+        {
+          "ticker": "WFSPX",
+          "slug": "wfspx",
+          "name": "iShares S&P 500 Index Fund",
+          "ter": 0.03,
+          "aum_usd": 21198365492,
+          "match_reason": "same_index",
+          "ter_diff": 0,
+          "url": "https://howtobuyetf.com/how-to-buy/wfspx"
+        },
+        {
+          "ticker": "IE00B6YX5C33",
+          "slug": "ie00b6yx5c33",
+          "name": "State Street SPDR S&P 500 UCITS ETF USD Unhedged (Dist)",
+          "ter": 0.03,
+          "aum_usd": 20858040000,
+          "match_reason": "same_index",
+          "ter_diff": 0,
+          "url": "https://howtobuyetf.com/how-to-buy/ie00b6yx5c33"
+        }
+      ]
+    },
+    {
+      "sample_group": "us_listed",
+      "ticker": "SPY",
+      "name": "State Street SPDR S&P 500 ETF Trust",
+      "domicile": "US",
+      "tracking_index": "S&P 500",
+      "matched_by_index": true,
+      "count": 5,
+      "alternatives": [
+        {
+          "ticker": "BSPGX",
+          "slug": "bspgx",
+          "name": "iShares S&P 500 Index Fund",
+          "ter": 0.01,
+          "aum_usd": 23693377088,
+          "match_reason": "same_index",
+          "ter_diff": -0.0845,
+          "url": "https://howtobuyetf.com/how-to-buy/bspgx"
+        },
+        {
+          "ticker": "SPYM",
+          "slug": "spym",
+          "name": "State Street SPDR Portfolio S&P 500 ETF",
+          "ter": 0.02,
+          "aum_usd": 183884870000,
+          "match_reason": "same_index",
+          "ter_diff": -0.0745,
+          "url": "https://howtobuyetf.com/how-to-buy/spym"
+        },
+        {
+          "ticker": "VOO",
+          "slug": "voo",
+          "name": "Vanguard S&P 500 ETF",
+          "ter": 0.03,
+          "aum_usd": 1000000000000,
+          "match_reason": "same_index",
+          "ter_diff": -0.0645,
+          "url": "https://howtobuyetf.com/how-to-buy/voo"
+        },
+        {
+          "ticker": "IVV",
+          "slug": "ivv",
+          "name": "iShares Core S&P 500 ETF",
+          "ter": 0.03,
+          "aum_usd": 879624432980,
+          "match_reason": "same_index",
+          "ter_diff": -0.0645,
+          "url": "https://howtobuyetf.com/how-to-buy/ivv"
+        },
+        {
+          "ticker": "WFSPX",
+          "slug": "wfspx",
+          "name": "iShares S&P 500 Index Fund",
+          "ter": 0.03,
+          "aum_usd": 21198365492,
+          "match_reason": "same_index",
+          "ter_diff": -0.0645,
+          "url": "https://howtobuyetf.com/how-to-buy/wfspx"
+        }
+      ]
+    },
+    {
+      "sample_group": "us_listed",
+      "ticker": "VTI",
+      "name": "Vanguard Morningstar Total Stock Market ETF",
+      "domicile": "US",
+      "tracking_index": "Morningstar US Total Market TR USD",
+      "matched_by_index": true,
+      "count": 5,
+      "alternatives": [
+        {
+          "ticker": "BKLC",
+          "slug": "bklc",
+          "name": "BNY Mellon US Large Cap Core Equity ETF",
+          "ter": 0,
+          "aum_usd": 6834474000,
+          "match_reason": "category_region",
+          "ter_diff": -0.03,
+          "url": "https://howtobuyetf.com/how-to-buy/bklc"
+        },
+        {
+          "ticker": "KDVD",
+          "slug": "kdvd",
+          "name": "Gabelli ETFs Trust Keeley Dividend ETF",
+          "ter": 0,
+          "aum_usd": 5654000,
+          "match_reason": "category_region",
+          "ter_diff": -0.03,
+          "url": "https://howtobuyetf.com/how-to-buy/kdvd"
+        },
+        {
+          "ticker": "SPYM",
+          "slug": "spym",
+          "name": "State Street SPDR Portfolio S&P 500 ETF",
+          "ter": 0.02,
+          "aum_usd": 183884870000,
+          "match_reason": "category_region",
+          "ter_diff": -0.01,
+          "url": "https://howtobuyetf.com/how-to-buy/spym"
+        },
+        {
+          "ticker": "BBUS",
+          "slug": "bbus",
+          "name": "JPMorgan BetaBuilders U.S. Equity ETF",
+          "ter": 0.02,
+          "aum_usd": 9555051000,
+          "match_reason": "category_region",
+          "ter_diff": -0.01,
+          "url": "https://howtobuyetf.com/how-to-buy/bbus"
+        },
+        {
+          "ticker": "BKTSX",
+          "slug": "bktsx",
+          "name": "iShares Total U.S. Stock Market Index Fund",
+          "ter": 0.02,
+          "aum_usd": 4286405788,
+          "match_reason": "category_region",
+          "ter_diff": -0.01,
+          "url": "https://howtobuyetf.com/how-to-buy/bktsx"
+        }
+      ]
+    },
+    {
+      "sample_group": "us_listed",
+      "ticker": "QQQ",
+      "name": "Invesco QQQ Trust, Series 1",
+      "domicile": "US",
+      "tracking_index": "NASDAQ 100 Index",
+      "matched_by_index": true,
+      "count": 5,
+      "alternatives": [
+        {
+          "ticker": "NJUN",
+          "slug": "njun",
+          "name": "Innovator Growth-100 Power Buffer ETF - June",
+          "ter": 0.79,
+          "aum_usd": 168371000,
+          "match_reason": "same_index",
+          "ter_diff": 0.61,
+          "url": "https://howtobuyetf.com/how-to-buy/njun"
+        },
+        {
+          "ticker": "TQQQ",
+          "slug": "tqqq",
+          "name": "ProShares UltraPro QQQ",
+          "ter": 0.86,
+          "aum_usd": 35335261000,
+          "match_reason": "same_index",
+          "ter_diff": 0.68,
+          "url": "https://howtobuyetf.com/how-to-buy/tqqq"
+        },
+        {
+          "ticker": "QLD",
+          "slug": "qld",
+          "name": "ProShares Ultra QQQ",
+          "ter": 0.95,
+          "aum_usd": 14209998000,
+          "match_reason": "same_index",
+          "ter_diff": 0.77,
+          "url": "https://howtobuyetf.com/how-to-buy/qld"
+        },
+        {
+          "ticker": "SQQQ",
+          "slug": "sqqq",
+          "name": "ProShares UltraPro Short QQQ",
+          "ter": 0.95,
+          "aum_usd": 1963128000,
+          "match_reason": "same_index",
+          "ter_diff": 0.77,
+          "url": "https://howtobuyetf.com/how-to-buy/sqqq"
+        },
+        {
+          "ticker": "PSQ",
+          "slug": "psq",
+          "name": "ProShares Short QQQ",
+          "ter": 0.95,
+          "aum_usd": 636633000,
+          "match_reason": "same_index",
+          "ter_diff": 0.77,
+          "url": "https://howtobuyetf.com/how-to-buy/psq"
+        }
+      ]
+    },
+    {
+      "sample_group": "us_listed",
+      "ticker": "VEA",
+      "name": "Vanguard FTSE Developed Markets ETF",
+      "domicile": "US",
+      "tracking_index": "FTSE Developed ex US All Cap Net Tax (US RIC) Index",
+      "matched_by_index": true,
+      "count": 5,
+      "alternatives": [
+        {
+          "ticker": "GGTL",
+          "slug": "ggtl",
+          "name": "Gabelli Global Technology Leaders ETF",
+          "ter": 0,
+          "aum_usd": 15123000,
+          "match_reason": "category_region",
+          "ter_diff": -0.03,
+          "url": "https://howtobuyetf.com/how-to-buy/ggtl"
+        },
+        {
+          "ticker": "GXLC",
+          "slug": "gxlc",
+          "name": "Global X Funds Global X U.S. 500 ETF",
+          "ter": 0.02,
+          "aum_usd": 4634000,
+          "match_reason": "category_region",
+          "ter_diff": -0.01,
+          "url": "https://howtobuyetf.com/how-to-buy/gxlc"
+        },
+        {
+          "ticker": "SPDW",
+          "slug": "spdw",
+          "name": "State Street SPDR Portfolio Developed World ex-US ETF",
+          "ter": 0.03,
+          "aum_usd": 40698830000,
+          "match_reason": "category_region",
+          "ter_diff": 0,
+          "url": "https://howtobuyetf.com/how-to-buy/spdw"
+        },
+        {
+          "ticker": "BKIE",
+          "slug": "bkie",
+          "name": "BNY Mellon International Equity ETF",
+          "ter": 0.04,
+          "aum_usd": 1325464000,
+          "match_reason": "category_region",
+          "ter_diff": 0.01,
+          "url": "https://howtobuyetf.com/how-to-buy/bkie"
+        },
+        {
+          "ticker": "IE00B60SX394",
+          "slug": "ie00b60sx394",
+          "name": "Invesco MSCI World UCITS ETF Acc",
+          "ter": 0.05,
+          "aum_usd": 10089360000,
+          "match_reason": "category_region",
+          "ter_diff": 0.02,
+          "url": "https://howtobuyetf.com/how-to-buy/ie00b60sx394"
+        }
+      ]
+    },
+    {
+      "sample_group": "us_listed",
+      "ticker": "VWO",
+      "name": "Vanguard FTSE Emerging Markets ETF",
+      "domicile": "US",
+      "tracking_index": "FTSE Custom Emerging Markets All Cap China A Inclusion Net Tax (US RIC) Index",
+      "matched_by_index": true,
+      "count": 5,
+      "alternatives": [
+        {
+          "ticker": "SPEM",
+          "slug": "spem",
+          "name": "State Street SPDR Portfolio Emerging Markets ETF",
+          "ter": 0.07,
+          "aum_usd": 16967360000,
+          "match_reason": "category_region",
+          "ter_diff": 0.01,
+          "url": "https://howtobuyetf.com/how-to-buy/spem"
+        },
+        {
+          "ticker": "VEXC",
+          "slug": "vexc",
+          "name": "Vanguard Emerging Markets ex-China ETF",
+          "ter": 0.07,
+          "aum_usd": 275800000,
+          "match_reason": "category_region",
+          "ter_diff": 0.01,
+          "url": "https://howtobuyetf.com/how-to-buy/vexc"
+        },
+        {
+          "ticker": "IE00BHZRR030",
+          "slug": "ie00bhzrr030",
+          "name": "Franklin FTSE Korea UCITS ETF",
+          "ter": 0.09,
+          "aum_usd": 4283280000,
+          "match_reason": "category_region",
+          "ter_diff": 0.03,
+          "url": "https://howtobuyetf.com/how-to-buy/ie00bhzrr030"
+        },
+        {
+          "ticker": "IE00B3DWVS88",
+          "slug": "ie00b3dwvs88",
+          "name": "Invesco MSCI Emerging Markets UCITS ETF Acc",
+          "ter": 0.09,
+          "aum_usd": 481680000,
+          "match_reason": "category_region",
+          "ter_diff": 0.03,
+          "url": "https://howtobuyetf.com/how-to-buy/ie00b3dwvs88"
+        },
+        {
+          "ticker": "LU2300295123",
+          "slug": "lu2300295123",
+          "name": "Amundi Prime Emerging Markets UCITS ETF DR (C)",
+          "ter": 0.1,
+          "aum_usd": 1008720000,
+          "match_reason": "category_region",
+          "ter_diff": 0.04,
+          "url": "https://howtobuyetf.com/how-to-buy/lu2300295123"
+        }
+      ]
+    },
+    {
+      "sample_group": "us_listed",
+      "ticker": "BND",
+      "name": "Vanguard Total Bond Market ETF",
+      "domicile": "US",
+      "tracking_index": "Bloomberg US Aggregate - Float Adjusted",
+      "matched_by_index": true,
+      "count": 5,
+      "alternatives": [
+        {
+          "ticker": "BKAG",
+          "slug": "bkag",
+          "name": "BNY Mellon Core Bond ETF",
+          "ter": 0,
+          "aum_usd": 1450440000,
+          "match_reason": "category_region",
+          "ter_diff": -0.03,
+          "url": "https://howtobuyetf.com/how-to-buy/bkag"
+        },
+        {
+          "ticker": "FAAA",
+          "slug": "faaa",
+          "name": "Fidelity AAA CLO ETF",
+          "ter": 0,
+          "aum_usd": 146059000,
+          "match_reason": "category_region",
+          "ter_diff": -0.03,
+          "url": "https://howtobuyetf.com/how-to-buy/faaa"
+        },
+        {
+          "ticker": "FCLO",
+          "slug": "fclo",
+          "name": "Fidelity CLO ETF",
+          "ter": 0,
+          "aum_usd": 50500000,
+          "match_reason": "category_region",
+          "ter_diff": -0.03,
+          "url": "https://howtobuyetf.com/how-to-buy/fclo"
+        },
+        {
+          "ticker": "GBHI",
+          "slug": "gbhi",
+          "name": "Gabelli ETFs Trust Gabelli High Income ETF",
+          "ter": 0.01,
+          "aum_usd": 4915000,
+          "match_reason": "category_region",
+          "ter_diff": -0.02,
+          "url": "https://howtobuyetf.com/how-to-buy/gbhi"
+        },
+        {
+          "ticker": "AGG",
+          "slug": "agg",
+          "name": "iShares Core U.S. Aggregate Bond ETF",
+          "ter": 0.03,
+          "aum_usd": 138508943567,
+          "match_reason": "category_region",
+          "ter_diff": 0,
+          "url": "https://howtobuyetf.com/how-to-buy/agg"
+        }
+      ]
+    },
+    {
+      "sample_group": "us_listed",
+      "ticker": "AGG",
+      "name": "iShares Core U.S. Aggregate Bond ETF",
+      "domicile": "US",
+      "tracking_index": "Bloomberg US Aggregate",
+      "matched_by_index": true,
+      "count": 5,
+      "alternatives": [
+        {
+          "ticker": "BKAG",
+          "slug": "bkag",
+          "name": "BNY Mellon Core Bond ETF",
+          "ter": 0,
+          "aum_usd": 1450440000,
+          "match_reason": "same_index",
+          "ter_diff": -0.03,
+          "url": "https://howtobuyetf.com/how-to-buy/bkag"
+        },
+        {
+          "ticker": "SCHZ",
+          "slug": "schz",
+          "name": "Schwab US Aggregate Bond ETF",
+          "ter": 0.03,
+          "aum_usd": 10658422000,
+          "match_reason": "same_index",
+          "ter_diff": 0,
+          "url": "https://howtobuyetf.com/how-to-buy/schz"
+        },
+        {
+          "ticker": "SPAB",
+          "slug": "spab",
+          "name": "State Street SPDR Portfolio Aggregate Bond ETF",
+          "ter": 0.03,
+          "aum_usd": 10340220000,
+          "match_reason": "same_index",
+          "ter_diff": 0,
+          "url": "https://howtobuyetf.com/how-to-buy/spab"
+        },
+        {
+          "ticker": "BBAG",
+          "slug": "bbag",
+          "name": "JPMorgan BetaBuilders U.S. Aggregate Bond ETF",
+          "ter": 0.03,
+          "aum_usd": 980241000,
+          "match_reason": "same_index",
+          "ter_diff": 0,
+          "url": "https://howtobuyetf.com/how-to-buy/bbag"
+        },
+        {
+          "ticker": "AGGM",
+          "slug": "aggm",
+          "name": "iShares 1-10 Year U.S. Aggregate Bond ETF",
+          "ter": 0.03,
+          "aum_usd": 130289456,
+          "match_reason": "same_index",
+          "ter_diff": 0,
+          "url": "https://howtobuyetf.com/how-to-buy/aggm"
+        }
+      ]
+    },
+    {
+      "sample_group": "us_listed",
+      "ticker": "SCHD",
+      "name": "Schwab US Dividend Equity ETF",
+      "domicile": "US",
+      "tracking_index": "Dow Jones U.S. Dividend 100",
+      "matched_by_index": true,
+      "count": 5,
+      "alternatives": [
+        {
+          "ticker": "BKLC",
+          "slug": "bklc",
+          "name": "BNY Mellon US Large Cap Core Equity ETF",
+          "ter": 0,
+          "aum_usd": 6834474000,
+          "match_reason": "category_region",
+          "ter_diff": -0.06,
+          "url": "https://howtobuyetf.com/how-to-buy/bklc"
+        },
+        {
+          "ticker": "KDVD",
+          "slug": "kdvd",
+          "name": "Gabelli ETFs Trust Keeley Dividend ETF",
+          "ter": 0,
+          "aum_usd": 5654000,
+          "match_reason": "category_region",
+          "ter_diff": -0.06,
+          "url": "https://howtobuyetf.com/how-to-buy/kdvd"
+        },
+        {
+          "ticker": "SPYM",
+          "slug": "spym",
+          "name": "State Street SPDR Portfolio S&P 500 ETF",
+          "ter": 0.02,
+          "aum_usd": 183884870000,
+          "match_reason": "category_region",
+          "ter_diff": -0.04,
+          "url": "https://howtobuyetf.com/how-to-buy/spym"
+        },
+        {
+          "ticker": "BBUS",
+          "slug": "bbus",
+          "name": "JPMorgan BetaBuilders U.S. Equity ETF",
+          "ter": 0.02,
+          "aum_usd": 9555051000,
+          "match_reason": "category_region",
+          "ter_diff": -0.04,
+          "url": "https://howtobuyetf.com/how-to-buy/bbus"
+        },
+        {
+          "ticker": "BKTSX",
+          "slug": "bktsx",
+          "name": "iShares Total U.S. Stock Market Index Fund",
+          "ter": 0.02,
+          "aum_usd": 4286405788,
+          "match_reason": "category_region",
+          "ter_diff": -0.04,
+          "url": "https://howtobuyetf.com/how-to-buy/bktsx"
+        }
+      ]
+    },
+    {
+      "sample_group": "us_listed",
+      "ticker": "VIG",
+      "name": "Vanguard Dividend Appreciation ETF",
+      "domicile": "US",
+      "tracking_index": "S&P U.S. Dividend Growers Index",
+      "matched_by_index": true,
+      "count": 5,
+      "alternatives": [
+        {
+          "ticker": "BKLC",
+          "slug": "bklc",
+          "name": "BNY Mellon US Large Cap Core Equity ETF",
+          "ter": 0,
+          "aum_usd": 6834474000,
+          "match_reason": "category_region",
+          "ter_diff": -0.04,
+          "url": "https://howtobuyetf.com/how-to-buy/bklc"
+        },
+        {
+          "ticker": "KDVD",
+          "slug": "kdvd",
+          "name": "Gabelli ETFs Trust Keeley Dividend ETF",
+          "ter": 0,
+          "aum_usd": 5654000,
+          "match_reason": "category_region",
+          "ter_diff": -0.04,
+          "url": "https://howtobuyetf.com/how-to-buy/kdvd"
+        },
+        {
+          "ticker": "SPYM",
+          "slug": "spym",
+          "name": "State Street SPDR Portfolio S&P 500 ETF",
+          "ter": 0.02,
+          "aum_usd": 183884870000,
+          "match_reason": "category_region",
+          "ter_diff": -0.02,
+          "url": "https://howtobuyetf.com/how-to-buy/spym"
+        },
+        {
+          "ticker": "BBUS",
+          "slug": "bbus",
+          "name": "JPMorgan BetaBuilders U.S. Equity ETF",
+          "ter": 0.02,
+          "aum_usd": 9555051000,
+          "match_reason": "category_region",
+          "ter_diff": -0.02,
+          "url": "https://howtobuyetf.com/how-to-buy/bbus"
+        },
+        {
+          "ticker": "BKTSX",
+          "slug": "bktsx",
+          "name": "iShares Total U.S. Stock Market Index Fund",
+          "ter": 0.02,
+          "aum_usd": 4286405788,
+          "match_reason": "category_region",
+          "ter_diff": -0.02,
+          "url": "https://howtobuyetf.com/how-to-buy/bktsx"
+        }
+      ]
+    },
+    {
+      "sample_group": "us_listed",
+      "ticker": "VXUS",
+      "name": "Vanguard Total International Stock ETF",
+      "domicile": "US",
+      "tracking_index": "FTSE Global All Cap x US",
+      "matched_by_index": true,
+      "count": 5,
+      "alternatives": [
+        {
+          "ticker": "GB00BNRRFY34",
+          "slug": "gb00bnrrfy34",
+          "name": "CoinShares Physical Staked Solana",
+          "ter": 0,
+          "aum_usd": 279720000,
+          "match_reason": "category_region",
+          "ter_diff": -0.05,
+          "url": "https://howtobuyetf.com/how-to-buy/gb00bnrrfy34"
+        },
+        {
+          "ticker": "GB00BNRRF659",
+          "slug": "gb00bnrrf659",
+          "name": "CoinShares Physical Staked Cardano",
+          "ter": 0,
+          "aum_usd": 15120000,
+          "match_reason": "category_region",
+          "ter_diff": -0.05,
+          "url": "https://howtobuyetf.com/how-to-buy/gb00bnrrf659"
+        },
+        {
+          "ticker": "GB00BNRRF105",
+          "slug": "gb00bnrrf105",
+          "name": "CoinShares Physical Staked Algorand",
+          "ter": 0,
+          "aum_usd": 9720000,
+          "match_reason": "category_region",
+          "ter_diff": -0.05,
+          "url": "https://howtobuyetf.com/how-to-buy/gb00bnrrf105"
+        },
+        {
+          "ticker": "GB00BMWB4803",
+          "slug": "gb00bmwb4803",
+          "name": "CoinShares Physical Staked Tezos",
+          "ter": 0,
+          "aum_usd": 6480000,
+          "match_reason": "category_region",
+          "ter_diff": -0.05,
+          "url": "https://howtobuyetf.com/how-to-buy/gb00bmwb4803"
+        },
+        {
+          "ticker": "GB00BNRRFW10",
+          "slug": "gb00bnrrfw10",
+          "name": "CoinShares Physical Staked Polkadot",
+          "ter": 0,
+          "aum_usd": 4320000,
+          "match_reason": "category_region",
+          "ter_diff": -0.05,
+          "url": "https://howtobuyetf.com/how-to-buy/gb00bnrrfw10"
+        }
+      ]
+    },
+    {
+      "sample_group": "us_listed",
+      "ticker": "IWM",
+      "name": "iShares Russell 2000 ETF",
+      "domicile": "US",
+      "tracking_index": "Russell 2000",
+      "matched_by_index": true,
+      "count": 5,
+      "alternatives": [
+        {
+          "ticker": "VTWO",
+          "slug": "vtwo",
+          "name": "Vanguard Russell 2000 ETF",
+          "ter": 0.06,
+          "aum_usd": 16600000000,
+          "match_reason": "same_index",
+          "ter_diff": -0.13,
+          "url": "https://howtobuyetf.com/how-to-buy/vtwo"
+        },
+        {
+          "ticker": "VTWG",
+          "slug": "vtwg",
+          "name": "Vanguard Russell 2000 Growth ETF",
+          "ter": 0.06,
+          "aum_usd": 1400000000,
+          "match_reason": "same_index",
+          "ter_diff": -0.13,
+          "url": "https://howtobuyetf.com/how-to-buy/vtwg"
+        },
+        {
+          "ticker": "VTWV",
+          "slug": "vtwv",
+          "name": "Vanguard Russell 2000 Value ETF",
+          "ter": 0.06,
+          "aum_usd": 1300000000,
+          "match_reason": "same_index",
+          "ter_diff": -0.13,
+          "url": "https://howtobuyetf.com/how-to-buy/vtwv"
+        },
+        {
+          "ticker": "BDBKX",
+          "slug": "bdbkx",
+          "name": "iShares Russell 2000 Small-Cap Index Fund",
+          "ter": 0.07,
+          "aum_usd": 2655154175,
+          "match_reason": "same_index",
+          "ter_diff": -0.12,
+          "url": "https://howtobuyetf.com/how-to-buy/bdbkx"
+        },
+        {
+          "ticker": "RSSL",
+          "slug": "rssl",
+          "name": "Global X Funds Global X Russell 2000 ETF",
+          "ter": 0.08,
+          "aum_usd": 1406170000,
+          "match_reason": "same_index",
+          "ter_diff": -0.11,
+          "url": "https://howtobuyetf.com/how-to-buy/rssl"
+        }
+      ]
+    },
+    {
+      "sample_group": "us_listed",
+      "ticker": "DIA",
+      "name": "State Street SPDR Dow Jones Industrial Average ETF Trust",
+      "domicile": "US",
+      "tracking_index": "Dow Jones Industrial Average",
+      "matched_by_index": true,
+      "count": 5,
+      "alternatives": [
+        {
+          "ticker": "CIND",
+          "slug": "cind",
+          "name": "iShares Dow Jones Industrial Average UCITS ETF (Acc)",
+          "ter": 0.33,
+          "aum_usd": 1799280000,
+          "match_reason": "same_index",
+          "ter_diff": 0.17,
+          "url": "https://howtobuyetf.com/how-to-buy/cind"
+        },
+        {
+          "ticker": "LU2572256662",
+          "slug": "lu2572256662",
+          "name": "Amundi PEA Dow Jones Industrial Average UCITS ETF Dist",
+          "ter": 0.45,
+          "aum_usd": 125280000,
+          "match_reason": "same_index",
+          "ter_diff": 0.29,
+          "url": "https://howtobuyetf.com/how-to-buy/lu2572256662"
+        },
+        {
+          "ticker": "FR0007056841",
+          "slug": "fr0007056841",
+          "name": "Amundi Dow Jones Industrial Average UCITS ETF Dist",
+          "ter": 0.5,
+          "aum_usd": 425520000,
+          "match_reason": "same_index",
+          "ter_diff": 0.34,
+          "url": "https://howtobuyetf.com/how-to-buy/fr0007056841"
+        },
+        {
+          "ticker": "DE0006289390",
+          "slug": "de0006289390",
+          "name": "iShares Dow Jones Industrial Average UCITS ETF (DE)",
+          "ter": 0.51,
+          "aum_usd": 341280000,
+          "match_reason": "same_index",
+          "ter_diff": 0.35,
+          "url": "https://howtobuyetf.com/how-to-buy/de0006289390"
+        },
+        {
+          "ticker": "UDOW",
+          "slug": "udow",
+          "name": "ProShares UltraPro Dow30",
+          "ter": 0.95,
+          "aum_usd": 918302000,
+          "match_reason": "same_index",
+          "ter_diff": 0.79,
+          "url": "https://howtobuyetf.com/how-to-buy/udow"
+        }
+      ]
+    },
+    {
+      "sample_group": "us_listed",
+      "ticker": "XLK",
+      "name": "State Street Technology Select Sector SPDR ETF",
+      "domicile": "US",
+      "tracking_index": "S&P Technology Select Sector",
+      "matched_by_index": true,
+      "count": 5,
+      "alternatives": [
+        {
+          "ticker": "XLKI",
+          "slug": "xlki",
+          "name": "State Street Technology Select Sector SPDR Premium Income ETF",
+          "ter": 0.35,
+          "aum_usd": 30590000,
+          "match_reason": "same_index",
+          "ter_diff": 0.27,
+          "url": "https://howtobuyetf.com/how-to-buy/xlki"
+        },
+        {
+          "ticker": "TECL",
+          "slug": "tecl",
+          "name": "Direxion Daily Technology Bull 3X ETF",
+          "ter": 0.94,
+          "aum_usd": 5505199000,
+          "match_reason": "same_index",
+          "ter_diff": 0.86,
+          "url": "https://howtobuyetf.com/how-to-buy/tecl"
+        },
+        {
+          "ticker": "REW",
+          "slug": "rew",
+          "name": "ProShares UltraShort Technology",
+          "ter": 0.95,
+          "aum_usd": 4592000,
+          "match_reason": "same_index",
+          "ter_diff": 0.87,
+          "url": "https://howtobuyetf.com/how-to-buy/rew"
+        },
+        {
+          "ticker": "TECS",
+          "slug": "tecs",
+          "name": "Direxion Daily Technology Bear 3X ETF",
+          "ter": 1.08,
+          "aum_usd": 79913000,
+          "match_reason": "same_index",
+          "ter_diff": 1,
+          "url": "https://howtobuyetf.com/how-to-buy/tecs"
+        },
+        {
+          "ticker": "BKLC",
+          "slug": "bklc",
+          "name": "BNY Mellon US Large Cap Core Equity ETF",
+          "ter": 0,
+          "aum_usd": 6834474000,
+          "match_reason": "category_region",
+          "ter_diff": -0.08,
+          "url": "https://howtobuyetf.com/how-to-buy/bklc"
+        }
+      ]
+    },
+    {
+      "sample_group": "us_listed",
+      "ticker": "XLF",
+      "name": "State Street Financial Select Sector SPDR ETF",
+      "domicile": "US",
+      "tracking_index": "S&P Financial Select Sector",
+      "matched_by_index": true,
+      "count": 5,
+      "alternatives": [
+        {
+          "ticker": "XLFI",
+          "slug": "xlfi",
+          "name": "State Street Financial Select Sector SPDR Premium Income ETF",
+          "ter": 0.35,
+          "aum_usd": 10480000,
+          "match_reason": "same_index",
+          "ter_diff": 0.27,
+          "url": "https://howtobuyetf.com/how-to-buy/xlfi"
+        },
+        {
+          "ticker": "FAS",
+          "slug": "fas",
+          "name": "Direxion Daily Financial Bull 3X ETF",
+          "ter": 0.92,
+          "aum_usd": 2127925000,
+          "match_reason": "same_index",
+          "ter_diff": 0.84,
+          "url": "https://howtobuyetf.com/how-to-buy/fas"
+        },
+        {
+          "ticker": "UYG",
+          "slug": "uyg",
+          "name": "ProShares Ultra Financials",
+          "ter": 0.95,
+          "aum_usd": 757197000,
+          "match_reason": "same_index",
+          "ter_diff": 0.87,
+          "url": "https://howtobuyetf.com/how-to-buy/uyg"
+        },
+        {
+          "ticker": "SEF",
+          "slug": "sef",
+          "name": "ProShares Short Financials",
+          "ter": 0.95,
+          "aum_usd": 14255000,
+          "match_reason": "same_index",
+          "ter_diff": 0.87,
+          "url": "https://howtobuyetf.com/how-to-buy/sef"
+        },
+        {
+          "ticker": "SKF",
+          "slug": "skf",
+          "name": "ProShares UltraShort Financials",
+          "ter": 0.95,
+          "aum_usd": 10156000,
+          "match_reason": "same_index",
+          "ter_diff": 0.87,
+          "url": "https://howtobuyetf.com/how-to-buy/skf"
+        }
+      ]
+    },
+    {
+      "sample_group": "us_listed",
+      "ticker": "VNQ",
+      "name": "Vanguard Real Estate ETF",
+      "domicile": "US",
+      "tracking_index": "MSCI US IMI/Real Estate 25-50",
+      "matched_by_index": true,
+      "count": 5,
+      "alternatives": [
+        {
+          "ticker": "VGT",
+          "slug": "vgt",
+          "name": "Vanguard Information Technology ETF",
+          "ter": 0.09,
+          "aum_usd": 154500000000,
+          "match_reason": "category_region",
+          "ter_diff": -0.04,
+          "url": "https://howtobuyetf.com/how-to-buy/vgt"
+        },
+        {
+          "ticker": "VHT",
+          "slug": "vht",
+          "name": "Vanguard Health Care ETF",
+          "ter": 0.09,
+          "aum_usd": 19100000000,
+          "match_reason": "category_region",
+          "ter_diff": -0.04,
+          "url": "https://howtobuyetf.com/how-to-buy/vht"
+        },
+        {
+          "ticker": "VFH",
+          "slug": "vfh",
+          "name": "Vanguard Financials ETF",
+          "ter": 0.09,
+          "aum_usd": 12700000000,
+          "match_reason": "category_region",
+          "ter_diff": -0.04,
+          "url": "https://howtobuyetf.com/how-to-buy/vfh"
+        },
+        {
+          "ticker": "VDE",
+          "slug": "vde",
+          "name": "Vanguard Energy ETF",
+          "ter": 0.09,
+          "aum_usd": 10400000000,
+          "match_reason": "category_region",
+          "ter_diff": -0.04,
+          "url": "https://howtobuyetf.com/how-to-buy/vde"
+        },
+        {
+          "ticker": "VIS",
+          "slug": "vis",
+          "name": "Vanguard Industrials ETF",
+          "ter": 0.09,
+          "aum_usd": 8000000000,
+          "match_reason": "category_region",
+          "ter_diff": -0.04,
+          "url": "https://howtobuyetf.com/how-to-buy/vis"
+        }
+      ]
+    },
+    {
+      "sample_group": "us_listed",
+      "ticker": "GLD",
+      "name": "SPDR Gold Shares",
+      "domicile": "US",
+      "tracking_index": "Gold",
+      "matched_by_index": true,
+      "count": 5,
+      "alternatives": [
+        {
+          "ticker": "DE000A0S9GB0",
+          "slug": "de000a0s9gb0",
+          "name": "Xetra-Gold",
+          "ter": 0,
+          "aum_usd": 22753440000,
+          "match_reason": "same_index",
+          "ter_diff": -0.4,
+          "url": "https://howtobuyetf.com/how-to-buy/de000a0s9gb0"
+        },
+        {
+          "ticker": "DE000EWG2LD7",
+          "slug": "de000ewg2ld7",
+          "name": "EUWAX Gold II",
+          "ter": 0,
+          "aum_usd": 4714200000,
+          "match_reason": "same_index",
+          "ter_diff": -0.4,
+          "url": "https://howtobuyetf.com/how-to-buy/de000ewg2ld7"
+        },
+        {
+          "ticker": "DE000EWG0LD1",
+          "slug": "de000ewg0ld1",
+          "name": "EUWAX Gold",
+          "ter": 0,
+          "aum_usd": 861840000,
+          "match_reason": "same_index",
+          "ter_diff": -0.4,
+          "url": "https://howtobuyetf.com/how-to-buy/de000ewg0ld1"
+        },
+        {
+          "ticker": "DE000TMG0LD6",
+          "slug": "de000tmg0ld6",
+          "name": "boerse.de Gold ETC",
+          "ter": 0,
+          "aum_usd": 150120000,
+          "match_reason": "same_index",
+          "ter_diff": -0.4,
+          "url": "https://howtobuyetf.com/how-to-buy/de000tmg0ld6"
+        },
+        {
+          "ticker": "IAUM",
+          "slug": "iaum",
+          "name": "iShares Gold Trust Micro",
+          "ter": 0.09,
+          "aum_usd": 8046647214,
+          "match_reason": "same_index",
+          "ter_diff": -0.31,
+          "url": "https://howtobuyetf.com/how-to-buy/iaum"
+        }
+      ]
+    },
+    {
+      "sample_group": "us_listed",
+      "ticker": "TLT",
+      "name": "iShares 20+ Year Treasury Bond ETF",
+      "domicile": "US",
+      "tracking_index": "US Treasury",
+      "matched_by_index": true,
+      "count": 5,
+      "alternatives": [
+        {
+          "ticker": "GOVT",
+          "slug": "govt",
+          "name": "iShares U.S. Treasury Bond ETF",
+          "ter": 0.05,
+          "aum_usd": 42348783794,
+          "match_reason": "same_index",
+          "ter_diff": -0.1,
+          "url": "https://howtobuyetf.com/how-to-buy/govt"
+        },
+        {
+          "ticker": "IE00BGYWFS63",
+          "slug": "ie00bgywfs63",
+          "name": "Vanguard USD Treasury Bond UCITS ETF Accumulating",
+          "ter": 0.05,
+          "aum_usd": 1554120000,
+          "match_reason": "same_index",
+          "ter_diff": -0.1,
+          "url": "https://howtobuyetf.com/how-to-buy/ie00bgywfs63"
+        },
+        {
+          "ticker": "IE00BZ163M45",
+          "slug": "ie00bz163m45",
+          "name": "Vanguard USD Treasury Bond UCITS ETF Distributing",
+          "ter": 0.05,
+          "aum_usd": 572400000,
+          "match_reason": "same_index",
+          "ter_diff": -0.1,
+          "url": "https://howtobuyetf.com/how-to-buy/ie00bz163m45"
+        },
+        {
+          "ticker": "IE00B44CND37",
+          "slug": "ie00b44cnd37",
+          "name": "State Street SPDR Bloomberg U.S. Treasury Bond UCITS ETF USD Unhedged (Dist)",
+          "ter": 0.05,
+          "aum_usd": 272160000,
+          "match_reason": "same_index",
+          "ter_diff": -0.1,
+          "url": "https://howtobuyetf.com/how-to-buy/ie00b44cnd37"
+        },
+        {
+          "ticker": "IE00BYSZ5V04",
+          "slug": "ie00bysz5v04",
+          "name": "State Street SPDR Bloomberg 10+ Year U.S. Treasury Bond UCITS ETF USD Unhedged (Dist)",
+          "ter": 0.05,
+          "aum_usd": 114480000,
+          "match_reason": "same_index",
+          "ter_diff": -0.1,
+          "url": "https://howtobuyetf.com/how-to-buy/ie00bysz5v04"
+        }
+      ]
+    },
+    {
+      "sample_group": "us_listed",
+      "ticker": "SMH",
+      "name": "Semiconductor ETF",
+      "domicile": "US",
+      "tracking_index": "MVIS US Listed Semiconductor 25",
+      "matched_by_index": true,
+      "count": 5,
+      "alternatives": [
+        {
+          "ticker": "KLMN",
+          "slug": "klmn",
+          "name": "Invesco MSCI North America Climate ETF",
+          "ter": 0.09,
+          "aum_usd": 2460611000,
+          "match_reason": "category_region",
+          "ter_diff": -0.26,
+          "url": "https://howtobuyetf.com/how-to-buy/klmn"
+        },
+        {
+          "ticker": "SOXQ",
+          "slug": "soxq",
+          "name": "Invesco PHLX Semiconductor ETF",
+          "ter": 0.19,
+          "aum_usd": 2845966000,
+          "match_reason": "category_region",
+          "ter_diff": -0.16,
+          "url": "https://howtobuyetf.com/how-to-buy/soxq"
+        },
+        {
+          "ticker": "IBBQ",
+          "slug": "ibbq",
+          "name": "Invesco Nasdaq Biotechnology ETF",
+          "ter": 0.19,
+          "aum_usd": 113599000,
+          "match_reason": "category_region",
+          "ter_diff": -0.16,
+          "url": "https://howtobuyetf.com/how-to-buy/ibbq"
+        },
+        {
+          "ticker": "KBWB",
+          "slug": "kbwb",
+          "name": "Invesco KBW Bank ETF",
+          "ter": 0.35,
+          "aum_usd": 6178326000,
+          "match_reason": "category_region",
+          "ter_diff": 0,
+          "url": "https://howtobuyetf.com/how-to-buy/kbwb"
+        },
+        {
+          "ticker": "BBH",
+          "slug": "bbh",
+          "name": "Biotech ETF",
+          "ter": 0.35,
+          "aum_usd": 486100000,
+          "match_reason": "category_region",
+          "ter_diff": 0,
+          "url": "https://howtobuyetf.com/how-to-buy/bbh"
+        }
+      ]
+    },
+    {
+      "sample_group": "ucits_substitutes",
+      "ticker": "CSPX",
+      "name": "iShares Core S&P 500 UCITS ETF USD (Acc)",
+      "domicile": "Ireland",
+      "tracking_index": "S&P 500",
+      "matched_by_index": true,
+      "count": 5,
+      "alternatives": [
+        {
+          "ticker": "BSPGX",
+          "slug": "bspgx",
+          "name": "iShares S&P 500 Index Fund",
+          "ter": 0.01,
+          "aum_usd": 23693377088,
+          "match_reason": "same_index",
+          "ter_diff": -0.06,
+          "url": "https://howtobuyetf.com/how-to-buy/bspgx"
+        },
+        {
+          "ticker": "SPYM",
+          "slug": "spym",
+          "name": "State Street SPDR Portfolio S&P 500 ETF",
+          "ter": 0.02,
+          "aum_usd": 183884870000,
+          "match_reason": "same_index",
+          "ter_diff": -0.05,
+          "url": "https://howtobuyetf.com/how-to-buy/spym"
+        },
+        {
+          "ticker": "VOO",
+          "slug": "voo",
+          "name": "Vanguard S&P 500 ETF",
+          "ter": 0.03,
+          "aum_usd": 1000000000000,
+          "match_reason": "same_index",
+          "ter_diff": -0.04,
+          "url": "https://howtobuyetf.com/how-to-buy/voo"
+        },
+        {
+          "ticker": "IVV",
+          "slug": "ivv",
+          "name": "iShares Core S&P 500 ETF",
+          "ter": 0.03,
+          "aum_usd": 879624432980,
+          "match_reason": "same_index",
+          "ter_diff": -0.04,
+          "url": "https://howtobuyetf.com/how-to-buy/ivv"
+        },
+        {
+          "ticker": "WFSPX",
+          "slug": "wfspx",
+          "name": "iShares S&P 500 Index Fund",
+          "ter": 0.03,
+          "aum_usd": 21198365492,
+          "match_reason": "same_index",
+          "ter_diff": -0.04,
+          "url": "https://howtobuyetf.com/how-to-buy/wfspx"
+        }
+      ]
+    },
+    {
+      "sample_group": "ucits_substitutes",
+      "ticker": "SWDA",
+      "name": "iShares Core MSCI World UCITS ETF USD (Acc)",
+      "domicile": "Ireland",
+      "tracking_index": "MSCI World",
+      "matched_by_index": true,
+      "count": 5,
+      "alternatives": [
+        {
+          "ticker": "IE00B60SX394",
+          "slug": "ie00b60sx394",
+          "name": "Invesco MSCI World UCITS ETF Acc",
+          "ter": 0.05,
+          "aum_usd": 10089360000,
+          "match_reason": "same_index",
+          "ter_diff": -0.15,
+          "url": "https://howtobuyetf.com/how-to-buy/ie00b60sx394"
+        },
+        {
+          "ticker": "IE000A0GH076",
+          "slug": "ie000a0gh076",
+          "name": "BNP Paribas Easy MSCI World UCITS ETF EUR Acc",
+          "ter": 0.05,
+          "aum_usd": 245160000,
+          "match_reason": "same_index",
+          "ter_diff": -0.15,
+          "url": "https://howtobuyetf.com/how-to-buy/ie000a0gh076"
+        },
+        {
+          "ticker": "IE000Y2ZYZ66",
+          "slug": "ie000y2zyz66",
+          "name": "BNP Paribas Easy MSCI World UCITS ETF USD Acc",
+          "ter": 0.05,
+          "aum_usd": 47520000,
+          "match_reason": "same_index",
+          "ter_diff": -0.15,
+          "url": "https://howtobuyetf.com/how-to-buy/ie000y2zyz66"
+        },
+        {
+          "ticker": "IE00BD4TXV59",
+          "slug": "ie00bd4txv59",
+          "name": "UBS Core MSCI World UCITS ETF USD acc",
+          "ter": 0.06,
+          "aum_usd": 12553920000,
+          "match_reason": "same_index",
+          "ter_diff": -0.14,
+          "url": "https://howtobuyetf.com/how-to-buy/ie00bd4txv59"
+        },
+        {
+          "ticker": "IE00B7KQ7B66",
+          "slug": "ie00b7kq7b66",
+          "name": "UBS Core MSCI World UCITS ETF USD dis",
+          "ter": 0.06,
+          "aum_usd": 2257200000,
+          "match_reason": "same_index",
+          "ter_diff": -0.14,
+          "url": "https://howtobuyetf.com/how-to-buy/ie00b7kq7b66"
+        }
+      ]
+    },
+    {
+      "sample_group": "ucits_substitutes",
+      "ticker": "EIMI",
+      "name": "iShares Core MSCI Emerging Markets IMI UCITS ETF (Acc)",
+      "domicile": "Ireland",
+      "tracking_index": "MSCI Emerging Markets",
+      "matched_by_index": true,
+      "count": 5,
+      "alternatives": [
+        {
+          "ticker": "IEMG",
+          "slug": "iemg",
+          "name": "iShares Core MSCI Emerging Markets ETF",
+          "ter": 0.09,
+          "aum_usd": 150819097990,
+          "match_reason": "same_index",
+          "ter_diff": -0.09,
+          "url": "https://howtobuyetf.com/how-to-buy/iemg"
+        },
+        {
+          "ticker": "IE00B3DWVS88",
+          "slug": "ie00b3dwvs88",
+          "name": "Invesco MSCI Emerging Markets UCITS ETF Acc",
+          "ter": 0.09,
+          "aum_usd": 481680000,
+          "match_reason": "same_index",
+          "ter_diff": -0.09,
+          "url": "https://howtobuyetf.com/how-to-buy/ie00b3dwvs88"
+        },
+        {
+          "ticker": "LU2573966905",
+          "slug": "lu2573966905",
+          "name": "Amundi Core MSCI Emerging Markets Swap UCITS ETF Dist",
+          "ter": 0.14,
+          "aum_usd": 5896800000,
+          "match_reason": "same_index",
+          "ter_diff": -0.04,
+          "url": "https://howtobuyetf.com/how-to-buy/lu2573966905"
+        },
+        {
+          "ticker": "LU2573967036",
+          "slug": "lu2573967036",
+          "name": "Amundi Core MSCI Emerging Markets Swap UCITS ETF Acc",
+          "ter": 0.14,
+          "aum_usd": 5809320000,
+          "match_reason": "same_index",
+          "ter_diff": -0.04,
+          "url": "https://howtobuyetf.com/how-to-buy/lu2573967036"
+        },
+        {
+          "ticker": "ESWP",
+          "slug": "eswp",
+          "name": "iShares MSCI EM Swap UCITS ETF",
+          "ter": 0.14,
+          "aum_usd": 252384602,
+          "match_reason": "same_index",
+          "ter_diff": -0.04,
+          "url": "https://howtobuyetf.com/how-to-buy/eswp"
+        }
+      ]
+    },
+    {
+      "sample_group": "ucits_substitutes",
+      "ticker": "SSAC",
+      "name": "iShares MSCI All Country World UCITS ETF USD (Acc)",
+      "domicile": "Ireland",
+      "tracking_index": "MSCI ACWI",
+      "matched_by_index": true,
+      "count": 5,
+      "alternatives": [
+        {
+          "ticker": "IE0009HF1MK9",
+          "slug": "ie0009hf1mk9",
+          "name": "Amundi Prime All Country World UCITS ETF Dist",
+          "ter": 0.07,
+          "aum_usd": 5651640000,
+          "match_reason": "same_index",
+          "ter_diff": -0.13,
+          "url": "https://howtobuyetf.com/how-to-buy/ie0009hf1mk9"
+        },
+        {
+          "ticker": "IE0003XJA0J9",
+          "slug": "ie0003xja0j9",
+          "name": "Amundi Prime All Country World UCITS ETF Acc",
+          "ter": 0.07,
+          "aum_usd": 3575880000,
+          "match_reason": "same_index",
+          "ter_diff": -0.13,
+          "url": "https://howtobuyetf.com/how-to-buy/ie0003xja0j9"
+        },
+        {
+          "ticker": "537A",
+          "slug": "537a",
+          "name": "NZAM 上場投信 全世界株式（MSCI ACWI）（為替ヘッジなし）",
+          "ter": 0.078,
+          "aum_usd": null,
+          "match_reason": "same_index",
+          "ter_diff": -0.122,
+          "url": "https://howtobuyetf.com/how-to-buy/537a"
+        },
+        {
+          "ticker": "IE000KTD59H4",
+          "slug": "ie000ktd59h4",
+          "name": "Amundi Prime All Country World UCITS ETF GBP Hedged Dist",
+          "ter": 0.1,
+          "aum_usd": 32400000,
+          "match_reason": "same_index",
+          "ter_diff": -0.1,
+          "url": "https://howtobuyetf.com/how-to-buy/ie000ktd59h4"
+        },
+        {
+          "ticker": "IE00B44Z5B48",
+          "slug": "ie00b44z5b48",
+          "name": "State Street SPDR MSCI All Country World UCITS ETF USD Unhedged (Acc)",
+          "ter": 0.12,
+          "aum_usd": 19610640000,
+          "match_reason": "same_index",
+          "ter_diff": -0.08,
+          "url": "https://howtobuyetf.com/how-to-buy/ie00b44z5b48"
+        }
+      ]
+    },
+    {
+      "sample_group": "ucits_substitutes",
+      "ticker": "CNDX",
+      "name": "iShares Nasdaq 100 UCITS ETF (Acc)",
+      "domicile": "Ireland",
+      "tracking_index": "Nasdaq 100",
+      "matched_by_index": true,
+      "count": 5,
+      "alternatives": [
+        {
+          "ticker": "EDGQ",
+          "slug": "edgq",
+          "name": "Global X Funds Global X Nasdaq-100 Income Edge ETF",
+          "ter": 0,
+          "aum_usd": 12148000,
+          "match_reason": "same_index",
+          "ter_diff": -0.3,
+          "url": "https://howtobuyetf.com/how-to-buy/edgq"
+        },
+        {
+          "ticker": "IQQ",
+          "slug": "iqq",
+          "name": "iShares Nasdaq 100 ETF",
+          "ter": 0.1,
+          "aum_usd": 700465153,
+          "match_reason": "same_index",
+          "ter_diff": -0.2,
+          "url": "https://howtobuyetf.com/how-to-buy/iqq"
+        },
+        {
+          "ticker": "QNDX",
+          "slug": "qndx",
+          "name": "State Street SPDR Portfolio Nasdaq 100 ETF",
+          "ter": 0.1,
+          "aum_usd": 527750000,
+          "match_reason": "same_index",
+          "ter_diff": -0.2,
+          "url": "https://howtobuyetf.com/how-to-buy/qndx"
+        },
+        {
+          "ticker": "534A",
+          "slug": "534a",
+          "name": "NZAM 上場投信 NASDAQ100（為替ヘッジなし）",
+          "ter": 0.1,
+          "aum_usd": null,
+          "match_reason": "same_index",
+          "ter_diff": -0.2,
+          "url": "https://howtobuyetf.com/how-to-buy/534a"
+        },
+        {
+          "ticker": "IE000SB4G4I4",
+          "slug": "ie000sb4g4i4",
+          "name": "UBS Nasdaq-100 UCITS ETF USD acc",
+          "ter": 0.13,
+          "aum_usd": 571320000,
+          "match_reason": "same_index",
+          "ter_diff": -0.17,
+          "url": "https://howtobuyetf.com/how-to-buy/ie000sb4g4i4"
+        }
+      ]
+    },
+    {
+      "sample_group": "ucits_substitutes",
+      "ticker": "IUSA",
+      "name": "iShares Core S&P 500 UCITS ETF USD (Dist)",
+      "domicile": "Ireland",
+      "tracking_index": "S&P 500",
+      "matched_by_index": true,
+      "count": 5,
+      "alternatives": [
+        {
+          "ticker": "BSPGX",
+          "slug": "bspgx",
+          "name": "iShares S&P 500 Index Fund",
+          "ter": 0.01,
+          "aum_usd": 23693377088,
+          "match_reason": "same_index",
+          "ter_diff": -0.06,
+          "url": "https://howtobuyetf.com/how-to-buy/bspgx"
+        },
+        {
+          "ticker": "SPYM",
+          "slug": "spym",
+          "name": "State Street SPDR Portfolio S&P 500 ETF",
+          "ter": 0.02,
+          "aum_usd": 183884870000,
+          "match_reason": "same_index",
+          "ter_diff": -0.05,
+          "url": "https://howtobuyetf.com/how-to-buy/spym"
+        },
+        {
+          "ticker": "VOO",
+          "slug": "voo",
+          "name": "Vanguard S&P 500 ETF",
+          "ter": 0.03,
+          "aum_usd": 1000000000000,
+          "match_reason": "same_index",
+          "ter_diff": -0.04,
+          "url": "https://howtobuyetf.com/how-to-buy/voo"
+        },
+        {
+          "ticker": "IVV",
+          "slug": "ivv",
+          "name": "iShares Core S&P 500 ETF",
+          "ter": 0.03,
+          "aum_usd": 879624432980,
+          "match_reason": "same_index",
+          "ter_diff": -0.04,
+          "url": "https://howtobuyetf.com/how-to-buy/ivv"
+        },
+        {
+          "ticker": "WFSPX",
+          "slug": "wfspx",
+          "name": "iShares S&P 500 Index Fund",
+          "ter": 0.03,
+          "aum_usd": 21198365492,
+          "match_reason": "same_index",
+          "ter_diff": -0.04,
+          "url": "https://howtobuyetf.com/how-to-buy/wfspx"
+        }
+      ]
+    },
+    {
+      "sample_group": "ucits_substitutes",
+      "ticker": "ISF",
+      "name": "iShares Core FTSE 100 UCITS ETF GBP (Dist)",
+      "domicile": "Ireland",
+      "tracking_index": "FTSE 100",
+      "matched_by_index": true,
+      "count": 5,
+      "alternatives": [
+        {
+          "ticker": "CUKX",
+          "slug": "cukx",
+          "name": "iShares Core FTSE 100 UCITS ETF GBP (Acc)",
+          "ter": 0.07,
+          "aum_usd": 4204440000,
+          "match_reason": "same_index",
+          "ter_diff": 0,
+          "url": "https://howtobuyetf.com/how-to-buy/cukx"
+        },
+        {
+          "ticker": "IE00B42TW061",
+          "slug": "ie00b42tw061",
+          "name": "HSBC FTSE 100 UCITS ETF GBP",
+          "ter": 0.07,
+          "aum_usd": 1108080000,
+          "match_reason": "same_index",
+          "ter_diff": 0,
+          "url": "https://howtobuyetf.com/how-to-buy/ie00b42tw061"
+        },
+        {
+          "ticker": "IE00B810Q511",
+          "slug": "ie00b810q511",
+          "name": "Vanguard FTSE 100 UCITS ETF (GBP) Distributing",
+          "ter": 0.09,
+          "aum_usd": 5945400000,
+          "match_reason": "same_index",
+          "ter_diff": 0.02,
+          "url": "https://howtobuyetf.com/how-to-buy/ie00b810q511"
+        },
+        {
+          "ticker": "IE00BFMXYP42",
+          "slug": "ie00bfmxyp42",
+          "name": "Vanguard FTSE 100 UCITS ETF (GBP) Accumulating",
+          "ter": 0.09,
+          "aum_usd": 2461320000,
+          "match_reason": "same_index",
+          "ter_diff": 0.02,
+          "url": "https://howtobuyetf.com/how-to-buy/ie00bfmxyp42"
+        },
+        {
+          "ticker": "LU0838780707",
+          "slug": "lu0838780707",
+          "name": "Xtrackers FTSE 100 UCITS ETF 1C",
+          "ter": 0.09,
+          "aum_usd": 114480000,
+          "match_reason": "same_index",
+          "ter_diff": 0.02,
+          "url": "https://howtobuyetf.com/how-to-buy/lu0838780707"
+        }
+      ]
+    },
+    {
+      "sample_group": "ucits_substitutes",
+      "ticker": "IB01",
+      "name": "iShares USD Treasury Bond 0-1yr UCITS ETF (Acc)",
+      "domicile": "Ireland",
+      "tracking_index": "US Treasury",
+      "matched_by_index": true,
+      "count": 5,
+      "alternatives": [
+        {
+          "ticker": "GOVT",
+          "slug": "govt",
+          "name": "iShares U.S. Treasury Bond ETF",
+          "ter": 0.05,
+          "aum_usd": 42348783794,
+          "match_reason": "same_index",
+          "ter_diff": -0.02,
+          "url": "https://howtobuyetf.com/how-to-buy/govt"
+        },
+        {
+          "ticker": "IE00BGYWFS63",
+          "slug": "ie00bgywfs63",
+          "name": "Vanguard USD Treasury Bond UCITS ETF Accumulating",
+          "ter": 0.05,
+          "aum_usd": 1554120000,
+          "match_reason": "same_index",
+          "ter_diff": -0.02,
+          "url": "https://howtobuyetf.com/how-to-buy/ie00bgywfs63"
+        },
+        {
+          "ticker": "IE00BZ163M45",
+          "slug": "ie00bz163m45",
+          "name": "Vanguard USD Treasury Bond UCITS ETF Distributing",
+          "ter": 0.05,
+          "aum_usd": 572400000,
+          "match_reason": "same_index",
+          "ter_diff": -0.02,
+          "url": "https://howtobuyetf.com/how-to-buy/ie00bz163m45"
+        },
+        {
+          "ticker": "IE00B44CND37",
+          "slug": "ie00b44cnd37",
+          "name": "State Street SPDR Bloomberg U.S. Treasury Bond UCITS ETF USD Unhedged (Dist)",
+          "ter": 0.05,
+          "aum_usd": 272160000,
+          "match_reason": "same_index",
+          "ter_diff": -0.02,
+          "url": "https://howtobuyetf.com/how-to-buy/ie00b44cnd37"
+        },
+        {
+          "ticker": "IE00BYSZ5V04",
+          "slug": "ie00bysz5v04",
+          "name": "State Street SPDR Bloomberg 10+ Year U.S. Treasury Bond UCITS ETF USD Unhedged (Dist)",
+          "ter": 0.05,
+          "aum_usd": 114480000,
+          "match_reason": "same_index",
+          "ter_diff": -0.02,
+          "url": "https://howtobuyetf.com/how-to-buy/ie00bysz5v04"
+        }
+      ]
+    },
+    {
+      "sample_group": "ucits_substitutes",
+      "ticker": "IUIT",
+      "name": "iShares S&P 500 Information Technology Sector UCITS ETF USD (Acc)",
+      "domicile": "Ireland",
+      "tracking_index": "S&P 500",
+      "matched_by_index": true,
+      "count": 5,
+      "alternatives": [
+        {
+          "ticker": "BSPGX",
+          "slug": "bspgx",
+          "name": "iShares S&P 500 Index Fund",
+          "ter": 0.01,
+          "aum_usd": 23693377088,
+          "match_reason": "same_index",
+          "ter_diff": -0.14,
+          "url": "https://howtobuyetf.com/how-to-buy/bspgx"
+        },
+        {
+          "ticker": "SPYM",
+          "slug": "spym",
+          "name": "State Street SPDR Portfolio S&P 500 ETF",
+          "ter": 0.02,
+          "aum_usd": 183884870000,
+          "match_reason": "same_index",
+          "ter_diff": -0.13,
+          "url": "https://howtobuyetf.com/how-to-buy/spym"
+        },
+        {
+          "ticker": "VOO",
+          "slug": "voo",
+          "name": "Vanguard S&P 500 ETF",
+          "ter": 0.03,
+          "aum_usd": 1000000000000,
+          "match_reason": "same_index",
+          "ter_diff": -0.12,
+          "url": "https://howtobuyetf.com/how-to-buy/voo"
+        },
+        {
+          "ticker": "IVV",
+          "slug": "ivv",
+          "name": "iShares Core S&P 500 ETF",
+          "ter": 0.03,
+          "aum_usd": 879624432980,
+          "match_reason": "same_index",
+          "ter_diff": -0.12,
+          "url": "https://howtobuyetf.com/how-to-buy/ivv"
+        },
+        {
+          "ticker": "WFSPX",
+          "slug": "wfspx",
+          "name": "iShares S&P 500 Index Fund",
+          "ter": 0.03,
+          "aum_usd": 21198365492,
+          "match_reason": "same_index",
+          "ter_diff": -0.12,
+          "url": "https://howtobuyetf.com/how-to-buy/wfspx"
+        }
+      ]
+    },
+    {
+      "sample_group": "ucits_substitutes",
+      "ticker": "EEDS",
+      "name": "iShares MSCI USA CTB Enhanced ESG UCITS ETF USD (Dist)",
+      "domicile": "Ireland",
+      "tracking_index": "MSCI USA ESG Enhanced Focus CTB",
+      "matched_by_index": true,
+      "count": 5,
+      "alternatives": [
+        {
+          "ticker": "EDMU",
+          "slug": "edmu",
+          "name": "iShares MSCI USA CTB Enhanced ESG UCITS ETF USD (Acc)",
+          "ter": 0.07,
+          "aum_usd": 9108720000,
+          "match_reason": "same_index",
+          "ter_diff": 0,
+          "url": "https://howtobuyetf.com/how-to-buy/edmu"
+        },
+        {
+          "ticker": "BSPGX",
+          "slug": "bspgx",
+          "name": "iShares S&P 500 Index Fund",
+          "ter": 0.01,
+          "aum_usd": 23693377088,
+          "match_reason": "category_region",
+          "ter_diff": -0.06,
+          "url": "https://howtobuyetf.com/how-to-buy/bspgx"
+        },
+        {
+          "ticker": "IVV",
+          "slug": "ivv",
+          "name": "iShares Core S&P 500 ETF",
+          "ter": 0.03,
+          "aum_usd": 879624432980,
+          "match_reason": "category_region",
+          "ter_diff": -0.04,
+          "url": "https://howtobuyetf.com/how-to-buy/ivv"
+        },
+        {
+          "ticker": "WFSPX",
+          "slug": "wfspx",
+          "name": "iShares S&P 500 Index Fund",
+          "ter": 0.03,
+          "aum_usd": 21198365492,
+          "match_reason": "category_region",
+          "ter_diff": -0.04,
+          "url": "https://howtobuyetf.com/how-to-buy/wfspx"
+        },
+        {
+          "ticker": "CSUS",
+          "slug": "csus",
+          "name": "iShares MSCI USA UCITS ETF (Acc)",
+          "ter": 0.03,
+          "aum_usd": 5045760000,
+          "match_reason": "category_region",
+          "ter_diff": -0.04,
+          "url": "https://howtobuyetf.com/how-to-buy/csus"
+        }
+      ]
+    },
+    {
+      "sample_group": "ucits_substitutes",
+      "ticker": "SMEA",
+      "name": "iShares Core MSCI Europe UCITS ETF EUR (Acc)",
+      "domicile": "Ireland",
+      "tracking_index": "MSCI Europe",
+      "matched_by_index": true,
+      "count": 5,
+      "alternatives": [
+        {
+          "ticker": "LU0446734104",
+          "slug": "lu0446734104",
+          "name": "UBS Core MSCI Europe UCITS ETF EUR dis",
+          "ter": 0.06,
+          "aum_usd": 1779840000,
+          "match_reason": "same_index",
+          "ter_diff": -0.06,
+          "url": "https://howtobuyetf.com/how-to-buy/lu0446734104"
+        },
+        {
+          "ticker": "LU0950668524",
+          "slug": "lu0950668524",
+          "name": "UBS Core MSCI Europe UCITS ETF EUR acc",
+          "ter": 0.06,
+          "aum_usd": 827280000,
+          "match_reason": "same_index",
+          "ter_diff": -0.06,
+          "url": "https://howtobuyetf.com/how-to-buy/lu0950668524"
+        },
+        {
+          "ticker": "IE00BKWQ0Q14",
+          "slug": "ie00bkwq0q14",
+          "name": "State Street SPDR MSCI Europe UCITS ETF EUR",
+          "ter": 0.08,
+          "aum_usd": 423360000,
+          "match_reason": "same_index",
+          "ter_diff": -0.04,
+          "url": "https://howtobuyetf.com/how-to-buy/ie00bkwq0q14"
+        },
+        {
+          "ticker": "IE00B5BD5K76",
+          "slug": "ie00b5bd5k76",
+          "name": "HSBC MSCI Europe UCITS ETF EUR",
+          "ter": 0.1,
+          "aum_usd": 387720000,
+          "match_reason": "same_index",
+          "ter_diff": -0.02,
+          "url": "https://howtobuyetf.com/how-to-buy/ie00b5bd5k76"
+        },
+        {
+          "ticker": "IE000ZQOIPB1",
+          "slug": "ie000zqoipb1",
+          "name": "HSBC MSCI Europe UCITS ETF EUR (Acc)",
+          "ter": 0.1,
+          "aum_usd": 98280000,
+          "match_reason": "same_index",
+          "ter_diff": -0.02,
+          "url": "https://howtobuyetf.com/how-to-buy/ie000zqoipb1"
+        }
+      ]
+    },
+    {
+      "sample_group": "ucits_substitutes",
+      "ticker": "I500",
+      "name": "iShares S&P 500 Swap UCITS ETF USD (Acc)",
+      "domicile": "Ireland",
+      "tracking_index": "S&P 500",
+      "matched_by_index": true,
+      "count": 5,
+      "alternatives": [
+        {
+          "ticker": "BSPGX",
+          "slug": "bspgx",
+          "name": "iShares S&P 500 Index Fund",
+          "ter": 0.01,
+          "aum_usd": 23693377088,
+          "match_reason": "same_index",
+          "ter_diff": -0.04,
+          "url": "https://howtobuyetf.com/how-to-buy/bspgx"
+        },
+        {
+          "ticker": "SPYM",
+          "slug": "spym",
+          "name": "State Street SPDR Portfolio S&P 500 ETF",
+          "ter": 0.02,
+          "aum_usd": 183884870000,
+          "match_reason": "same_index",
+          "ter_diff": -0.03,
+          "url": "https://howtobuyetf.com/how-to-buy/spym"
+        },
+        {
+          "ticker": "VOO",
+          "slug": "voo",
+          "name": "Vanguard S&P 500 ETF",
+          "ter": 0.03,
+          "aum_usd": 1000000000000,
+          "match_reason": "same_index",
+          "ter_diff": -0.02,
+          "url": "https://howtobuyetf.com/how-to-buy/voo"
+        },
+        {
+          "ticker": "IVV",
+          "slug": "ivv",
+          "name": "iShares Core S&P 500 ETF",
+          "ter": 0.03,
+          "aum_usd": 879624432980,
+          "match_reason": "same_index",
+          "ter_diff": -0.02,
+          "url": "https://howtobuyetf.com/how-to-buy/ivv"
+        },
+        {
+          "ticker": "WFSPX",
+          "slug": "wfspx",
+          "name": "iShares S&P 500 Index Fund",
+          "ter": 0.03,
+          "aum_usd": 21198365492,
+          "match_reason": "same_index",
+          "ter_diff": -0.02,
+          "url": "https://howtobuyetf.com/how-to-buy/wfspx"
+        }
+      ]
+    },
+    {
+      "sample_group": "ucits_substitutes",
+      "ticker": "IMEU",
+      "name": "iShares Core MSCI Europe UCITS ETF EUR (Dist)",
+      "domicile": "Ireland",
+      "tracking_index": "MSCI Europe",
+      "matched_by_index": true,
+      "count": 5,
+      "alternatives": [
+        {
+          "ticker": "LU0446734104",
+          "slug": "lu0446734104",
+          "name": "UBS Core MSCI Europe UCITS ETF EUR dis",
+          "ter": 0.06,
+          "aum_usd": 1779840000,
+          "match_reason": "same_index",
+          "ter_diff": -0.06,
+          "url": "https://howtobuyetf.com/how-to-buy/lu0446734104"
+        },
+        {
+          "ticker": "LU0950668524",
+          "slug": "lu0950668524",
+          "name": "UBS Core MSCI Europe UCITS ETF EUR acc",
+          "ter": 0.06,
+          "aum_usd": 827280000,
+          "match_reason": "same_index",
+          "ter_diff": -0.06,
+          "url": "https://howtobuyetf.com/how-to-buy/lu0950668524"
+        },
+        {
+          "ticker": "IE00BKWQ0Q14",
+          "slug": "ie00bkwq0q14",
+          "name": "State Street SPDR MSCI Europe UCITS ETF EUR",
+          "ter": 0.08,
+          "aum_usd": 423360000,
+          "match_reason": "same_index",
+          "ter_diff": -0.04,
+          "url": "https://howtobuyetf.com/how-to-buy/ie00bkwq0q14"
+        },
+        {
+          "ticker": "IE00B5BD5K76",
+          "slug": "ie00b5bd5k76",
+          "name": "HSBC MSCI Europe UCITS ETF EUR",
+          "ter": 0.1,
+          "aum_usd": 387720000,
+          "match_reason": "same_index",
+          "ter_diff": -0.02,
+          "url": "https://howtobuyetf.com/how-to-buy/ie00b5bd5k76"
+        },
+        {
+          "ticker": "IE000ZQOIPB1",
+          "slug": "ie000zqoipb1",
+          "name": "HSBC MSCI Europe UCITS ETF EUR (Acc)",
+          "ter": 0.1,
+          "aum_usd": 98280000,
+          "match_reason": "same_index",
+          "ter_diff": -0.02,
+          "url": "https://howtobuyetf.com/how-to-buy/ie000zqoipb1"
+        }
+      ]
+    },
+    {
+      "sample_group": "ucits_substitutes",
+      "ticker": "CSX5",
+      "name": "iShares Core EURO STOXX 50 UCITS ETF EUR (Acc)",
+      "domicile": "Ireland",
+      "tracking_index": "EURO STOXX 50",
+      "matched_by_index": true,
+      "count": 5,
+      "alternatives": [
+        {
+          "ticker": "IE00B4K6B022",
+          "slug": "ie00b4k6b022",
+          "name": "HSBC EURO STOXX 50 UCITS ETF EUR",
+          "ter": 0.05,
+          "aum_usd": 1612440000,
+          "match_reason": "same_index",
+          "ter_diff": -0.05,
+          "url": "https://howtobuyetf.com/how-to-buy/ie00b4k6b022"
+        },
+        {
+          "ticker": "IE00B60SWX25",
+          "slug": "ie00b60swx25",
+          "name": "Invesco EURO STOXX 50 UCITS ETF",
+          "ter": 0.05,
+          "aum_usd": 1292760000,
+          "match_reason": "same_index",
+          "ter_diff": -0.05,
+          "url": "https://howtobuyetf.com/how-to-buy/ie00b60swx25"
+        },
+        {
+          "ticker": "IE000MWUQBJ0",
+          "slug": "ie000mwuqbj0",
+          "name": "HSBC Euro Stoxx 50 UCITS ETF EUR (Acc)",
+          "ter": 0.05,
+          "aum_usd": 632880000,
+          "match_reason": "same_index",
+          "ter_diff": -0.05,
+          "url": "https://howtobuyetf.com/how-to-buy/ie000mwuqbj0"
+        },
+        {
+          "ticker": "XS2427362145",
+          "slug": "xs2427362145",
+          "name": "WisdomTree Euro Stoxx 50",
+          "ter": 0.05,
+          "aum_usd": 100440000,
+          "match_reason": "same_index",
+          "ter_diff": -0.05,
+          "url": "https://howtobuyetf.com/how-to-buy/xs2427362145"
+        },
+        {
+          "ticker": "IE00B5B5TG76",
+          "slug": "ie00b5b5tg76",
+          "name": "Invesco EURO STOXX 50 UCITS ETF Dist",
+          "ter": 0.05,
+          "aum_usd": 43200000,
+          "match_reason": "same_index",
+          "ter_diff": -0.05,
+          "url": "https://howtobuyetf.com/how-to-buy/ie00b5b5tg76"
+        }
+      ]
+    },
+    {
+      "sample_group": "ucits_substitutes",
+      "ticker": "IUSE",
+      "name": "iShares S&P 500 EUR Hedged UCITS ETF (Acc)",
+      "domicile": "Ireland",
+      "tracking_index": "S&P 500",
+      "matched_by_index": true,
+      "count": 5,
+      "alternatives": [
+        {
+          "ticker": "BSPGX",
+          "slug": "bspgx",
+          "name": "iShares S&P 500 Index Fund",
+          "ter": 0.01,
+          "aum_usd": 23693377088,
+          "match_reason": "same_index",
+          "ter_diff": -0.19,
+          "url": "https://howtobuyetf.com/how-to-buy/bspgx"
+        },
+        {
+          "ticker": "SPYM",
+          "slug": "spym",
+          "name": "State Street SPDR Portfolio S&P 500 ETF",
+          "ter": 0.02,
+          "aum_usd": 183884870000,
+          "match_reason": "same_index",
+          "ter_diff": -0.18,
+          "url": "https://howtobuyetf.com/how-to-buy/spym"
+        },
+        {
+          "ticker": "VOO",
+          "slug": "voo",
+          "name": "Vanguard S&P 500 ETF",
+          "ter": 0.03,
+          "aum_usd": 1000000000000,
+          "match_reason": "same_index",
+          "ter_diff": -0.17,
+          "url": "https://howtobuyetf.com/how-to-buy/voo"
+        },
+        {
+          "ticker": "IVV",
+          "slug": "ivv",
+          "name": "iShares Core S&P 500 ETF",
+          "ter": 0.03,
+          "aum_usd": 879624432980,
+          "match_reason": "same_index",
+          "ter_diff": -0.17,
+          "url": "https://howtobuyetf.com/how-to-buy/ivv"
+        },
+        {
+          "ticker": "WFSPX",
+          "slug": "wfspx",
+          "name": "iShares S&P 500 Index Fund",
+          "ter": 0.03,
+          "aum_usd": 21198365492,
+          "match_reason": "same_index",
+          "ter_diff": -0.17,
+          "url": "https://howtobuyetf.com/how-to-buy/wfspx"
+        }
+      ]
+    },
+    {
+      "sample_group": "ucits_substitutes",
+      "ticker": "DJSXE",
+      "name": "iShares Core EURO STOXX 50 UCITS ETF (DE)",
+      "domicile": "Germany",
+      "tracking_index": "EURO STOXX 50",
+      "matched_by_index": true,
+      "count": 5,
+      "alternatives": [
+        {
+          "ticker": "IE00B4K6B022",
+          "slug": "ie00b4k6b022",
+          "name": "HSBC EURO STOXX 50 UCITS ETF EUR",
+          "ter": 0.05,
+          "aum_usd": 1612440000,
+          "match_reason": "same_index",
+          "ter_diff": -0.04,
+          "url": "https://howtobuyetf.com/how-to-buy/ie00b4k6b022"
+        },
+        {
+          "ticker": "IE00B60SWX25",
+          "slug": "ie00b60swx25",
+          "name": "Invesco EURO STOXX 50 UCITS ETF",
+          "ter": 0.05,
+          "aum_usd": 1292760000,
+          "match_reason": "same_index",
+          "ter_diff": -0.04,
+          "url": "https://howtobuyetf.com/how-to-buy/ie00b60swx25"
+        },
+        {
+          "ticker": "IE000MWUQBJ0",
+          "slug": "ie000mwuqbj0",
+          "name": "HSBC Euro Stoxx 50 UCITS ETF EUR (Acc)",
+          "ter": 0.05,
+          "aum_usd": 632880000,
+          "match_reason": "same_index",
+          "ter_diff": -0.04,
+          "url": "https://howtobuyetf.com/how-to-buy/ie000mwuqbj0"
+        },
+        {
+          "ticker": "XS2427362145",
+          "slug": "xs2427362145",
+          "name": "WisdomTree Euro Stoxx 50",
+          "ter": 0.05,
+          "aum_usd": 100440000,
+          "match_reason": "same_index",
+          "ter_diff": -0.04,
+          "url": "https://howtobuyetf.com/how-to-buy/xs2427362145"
+        },
+        {
+          "ticker": "IE00B5B5TG76",
+          "slug": "ie00b5b5tg76",
+          "name": "Invesco EURO STOXX 50 UCITS ETF Dist",
+          "ter": 0.05,
+          "aum_usd": 43200000,
+          "match_reason": "same_index",
+          "ter_diff": -0.04,
+          "url": "https://howtobuyetf.com/how-to-buy/ie00b5b5tg76"
+        }
+      ]
+    },
+    {
+      "sample_group": "ucits_substitutes",
+      "ticker": "SEMA",
+      "name": "iShares MSCI EM UCITS ETF USD (Acc)",
+      "domicile": "Ireland",
+      "tracking_index": "MSCI Emerging Markets",
+      "matched_by_index": true,
+      "count": 5,
+      "alternatives": [
+        {
+          "ticker": "IEMG",
+          "slug": "iemg",
+          "name": "iShares Core MSCI Emerging Markets ETF",
+          "ter": 0.09,
+          "aum_usd": 150819097990,
+          "match_reason": "same_index",
+          "ter_diff": -0.09,
+          "url": "https://howtobuyetf.com/how-to-buy/iemg"
+        },
+        {
+          "ticker": "IE00B3DWVS88",
+          "slug": "ie00b3dwvs88",
+          "name": "Invesco MSCI Emerging Markets UCITS ETF Acc",
+          "ter": 0.09,
+          "aum_usd": 481680000,
+          "match_reason": "same_index",
+          "ter_diff": -0.09,
+          "url": "https://howtobuyetf.com/how-to-buy/ie00b3dwvs88"
+        },
+        {
+          "ticker": "LU2573966905",
+          "slug": "lu2573966905",
+          "name": "Amundi Core MSCI Emerging Markets Swap UCITS ETF Dist",
+          "ter": 0.14,
+          "aum_usd": 5896800000,
+          "match_reason": "same_index",
+          "ter_diff": -0.04,
+          "url": "https://howtobuyetf.com/how-to-buy/lu2573966905"
+        },
+        {
+          "ticker": "LU2573967036",
+          "slug": "lu2573967036",
+          "name": "Amundi Core MSCI Emerging Markets Swap UCITS ETF Acc",
+          "ter": 0.14,
+          "aum_usd": 5809320000,
+          "match_reason": "same_index",
+          "ter_diff": -0.04,
+          "url": "https://howtobuyetf.com/how-to-buy/lu2573967036"
+        },
+        {
+          "ticker": "ESWP",
+          "slug": "eswp",
+          "name": "iShares MSCI EM Swap UCITS ETF",
+          "ter": 0.14,
+          "aum_usd": 252384602,
+          "match_reason": "same_index",
+          "ter_diff": -0.04,
+          "url": "https://howtobuyetf.com/how-to-buy/eswp"
+        }
+      ]
+    },
+    {
+      "sample_group": "ucits_substitutes",
+      "ticker": "IEAC",
+      "name": "iShares Core EUR Corporate Bond UCITS ETF (Dist)",
+      "domicile": "Ireland",
+      "tracking_index": "Bloomberg Euro Corporate Bond",
+      "matched_by_index": true,
+      "count": 5,
+      "alternatives": [
+        {
+          "ticker": "IE00BZ163G84",
+          "slug": "ie00bz163g84",
+          "name": "Vanguard EUR Corporate Bond UCITS ETF (EUR) Distributing",
+          "ter": 0.07,
+          "aum_usd": 3571560000,
+          "match_reason": "same_index",
+          "ter_diff": -0.02,
+          "url": "https://howtobuyetf.com/how-to-buy/ie00bz163g84"
+        },
+        {
+          "ticker": "IE00BGYWT403",
+          "slug": "ie00bgywt403",
+          "name": "Vanguard EUR Corporate Bond UCITS ETF Accumulating",
+          "ter": 0.07,
+          "aum_usd": 3031560000,
+          "match_reason": "same_index",
+          "ter_diff": -0.02,
+          "url": "https://howtobuyetf.com/how-to-buy/ie00bgywt403"
+        },
+        {
+          "ticker": "LU0478205379",
+          "slug": "lu0478205379",
+          "name": "Xtrackers II EUR Corporate Bond UCITS ETF 1C",
+          "ter": 0.09,
+          "aum_usd": 4999320000,
+          "match_reason": "same_index",
+          "ter_diff": 0,
+          "url": "https://howtobuyetf.com/how-to-buy/lu0478205379"
+        },
+        {
+          "ticker": "IEAA",
+          "slug": "ieaa",
+          "name": "iShares Core EUR Corporate Bond UCITS ETF (Acc)",
+          "ter": 0.09,
+          "aum_usd": 4250880000,
+          "match_reason": "same_index",
+          "ter_diff": 0,
+          "url": "https://howtobuyetf.com/how-to-buy/ieaa"
+        },
+        {
+          "ticker": "LU0478205965",
+          "slug": "lu0478205965",
+          "name": "Xtrackers II EUR Corporate Bond UCITS ETF 1D",
+          "ter": 0.09,
+          "aum_usd": 58320000,
+          "match_reason": "same_index",
+          "ter_diff": 0,
+          "url": "https://howtobuyetf.com/how-to-buy/lu0478205965"
+        }
+      ]
+    },
+    {
+      "sample_group": "ucits_substitutes",
+      "ticker": "DAXEX",
+      "name": "iShares Core DAX® UCITS ETF (DE) EUR (Acc)",
+      "domicile": "Germany",
+      "tracking_index": "DAX",
+      "matched_by_index": true,
+      "count": 5,
+      "alternatives": [
+        {
+          "ticker": "LU2611732046",
+          "slug": "lu2611732046",
+          "name": "Amundi Core DAX UCITS ETF Dist",
+          "ter": 0.08,
+          "aum_usd": 1611360000,
+          "match_reason": "same_index",
+          "ter_diff": -0.08,
+          "url": "https://howtobuyetf.com/how-to-buy/lu2611732046"
+        },
+        {
+          "ticker": "LU0274211480",
+          "slug": "lu0274211480",
+          "name": "Xtrackers DAX UCITS ETF 1C",
+          "ter": 0.09,
+          "aum_usd": 7452000000,
+          "match_reason": "same_index",
+          "ter_diff": -0.07,
+          "url": "https://howtobuyetf.com/how-to-buy/lu0274211480"
+        },
+        {
+          "ticker": "LU0838782315",
+          "slug": "lu0838782315",
+          "name": "Xtrackers DAX ESG Screened UCITS ETF 1D",
+          "ter": 0.09,
+          "aum_usd": 579960000,
+          "match_reason": "same_index",
+          "ter_diff": -0.07,
+          "url": "https://howtobuyetf.com/how-to-buy/lu0838782315"
+        },
+        {
+          "ticker": "LU1349386927",
+          "slug": "lu1349386927",
+          "name": "Xtrackers DAX UCITS ETF 1D",
+          "ter": 0.09,
+          "aum_usd": 170640000,
+          "match_reason": "same_index",
+          "ter_diff": -0.07,
+          "url": "https://howtobuyetf.com/how-to-buy/lu1349386927"
+        },
+        {
+          "ticker": "FR0010655712",
+          "slug": "fr0010655712",
+          "name": "Amundi ETF DAX UCITS ETF DR",
+          "ter": 0.1,
+          "aum_usd": 1497960000,
+          "match_reason": "same_index",
+          "ter_diff": -0.06,
+          "url": "https://howtobuyetf.com/how-to-buy/fr0010655712"
+        }
+      ]
+    },
+    {
+      "sample_group": "ucits_substitutes",
+      "ticker": "IWRD",
+      "name": "iShares MSCI World UCITS ETF (Dist)",
+      "domicile": "Ireland",
+      "tracking_index": "MSCI World",
+      "matched_by_index": true,
+      "count": 5,
+      "alternatives": [
+        {
+          "ticker": "IE00B60SX394",
+          "slug": "ie00b60sx394",
+          "name": "Invesco MSCI World UCITS ETF Acc",
+          "ter": 0.05,
+          "aum_usd": 10089360000,
+          "match_reason": "same_index",
+          "ter_diff": -0.45,
+          "url": "https://howtobuyetf.com/how-to-buy/ie00b60sx394"
+        },
+        {
+          "ticker": "IE000A0GH076",
+          "slug": "ie000a0gh076",
+          "name": "BNP Paribas Easy MSCI World UCITS ETF EUR Acc",
+          "ter": 0.05,
+          "aum_usd": 245160000,
+          "match_reason": "same_index",
+          "ter_diff": -0.45,
+          "url": "https://howtobuyetf.com/how-to-buy/ie000a0gh076"
+        },
+        {
+          "ticker": "IE000Y2ZYZ66",
+          "slug": "ie000y2zyz66",
+          "name": "BNP Paribas Easy MSCI World UCITS ETF USD Acc",
+          "ter": 0.05,
+          "aum_usd": 47520000,
+          "match_reason": "same_index",
+          "ter_diff": -0.45,
+          "url": "https://howtobuyetf.com/how-to-buy/ie000y2zyz66"
+        },
+        {
+          "ticker": "IE00BD4TXV59",
+          "slug": "ie00bd4txv59",
+          "name": "UBS Core MSCI World UCITS ETF USD acc",
+          "ter": 0.06,
+          "aum_usd": 12553920000,
+          "match_reason": "same_index",
+          "ter_diff": -0.44,
+          "url": "https://howtobuyetf.com/how-to-buy/ie00bd4txv59"
+        },
+        {
+          "ticker": "IE00B7KQ7B66",
+          "slug": "ie00b7kq7b66",
+          "name": "UBS Core MSCI World UCITS ETF USD dis",
+          "ter": 0.06,
+          "aum_usd": 2257200000,
+          "match_reason": "same_index",
+          "ter_diff": -0.44,
+          "url": "https://howtobuyetf.com/how-to-buy/ie00b7kq7b66"
+        }
+      ]
+    },
+    {
+      "sample_group": "asia_pacific_europe",
+      "ticker": "069500",
+      "name": "KODEX 200",
+      "domicile": "South Korea",
+      "tracking_index": null,
+      "matched_by_index": false,
+      "count": 5,
+      "alternatives": [
+        {
+          "ticker": "488770",
+          "slug": "488770",
+          "name": "KODEX 머니마켓액티브",
+          "ter": null,
+          "aum_usd": 8573191849,
+          "match_reason": "category_region",
+          "ter_diff": null,
+          "url": "https://howtobuyetf.com/how-to-buy/488770"
+        },
+        {
+          "ticker": "102110",
+          "slug": "102110",
+          "name": "TIGER 200",
+          "ter": null,
+          "aum_usd": 6399000042,
+          "match_reason": "category_region",
+          "ter_diff": null,
+          "url": "https://howtobuyetf.com/how-to-buy/102110"
+        },
+        {
+          "ticker": "396500",
+          "slug": "396500",
+          "name": "TIGER 반도체TOP10",
+          "ter": null,
+          "aum_usd": 5618555541,
+          "match_reason": "category_region",
+          "ter_diff": null,
+          "url": "https://howtobuyetf.com/how-to-buy/396500"
+        },
+        {
+          "ticker": "459580",
+          "slug": "459580",
+          "name": "KODEX CD금리액티브(합성)",
+          "ter": null,
+          "aum_usd": 5322589510,
+          "match_reason": "category_region",
+          "ter_diff": null,
+          "url": "https://howtobuyetf.com/how-to-buy/459580"
+        },
+        {
+          "ticker": "278530",
+          "slug": "278530",
+          "name": "KODEX 200TR",
+          "ter": null,
+          "aum_usd": 4719184734,
+          "match_reason": "category_region",
+          "ter_diff": null,
+          "url": "https://howtobuyetf.com/how-to-buy/278530"
+        }
+      ]
+    },
+    {
+      "sample_group": "asia_pacific_europe",
+      "ticker": "360750",
+      "name": "TIGER 미국S&P500",
+      "domicile": "South Korea",
+      "tracking_index": "S&P 500",
+      "matched_by_index": true,
+      "count": 5,
+      "alternatives": [
+        {
+          "ticker": "BSPGX",
+          "slug": "bspgx",
+          "name": "iShares S&P 500 Index Fund",
+          "ter": 0.01,
+          "aum_usd": 23693377088,
+          "match_reason": "same_index",
+          "ter_diff": null,
+          "url": "https://howtobuyetf.com/how-to-buy/bspgx"
+        },
+        {
+          "ticker": "SPYM",
+          "slug": "spym",
+          "name": "State Street SPDR Portfolio S&P 500 ETF",
+          "ter": 0.02,
+          "aum_usd": 183884870000,
+          "match_reason": "same_index",
+          "ter_diff": null,
+          "url": "https://howtobuyetf.com/how-to-buy/spym"
+        },
+        {
+          "ticker": "VOO",
+          "slug": "voo",
+          "name": "Vanguard S&P 500 ETF",
+          "ter": 0.03,
+          "aum_usd": 1000000000000,
+          "match_reason": "same_index",
+          "ter_diff": null,
+          "url": "https://howtobuyetf.com/how-to-buy/voo"
+        },
+        {
+          "ticker": "IVV",
+          "slug": "ivv",
+          "name": "iShares Core S&P 500 ETF",
+          "ter": 0.03,
+          "aum_usd": 879624432980,
+          "match_reason": "same_index",
+          "ter_diff": null,
+          "url": "https://howtobuyetf.com/how-to-buy/ivv"
+        },
+        {
+          "ticker": "WFSPX",
+          "slug": "wfspx",
+          "name": "iShares S&P 500 Index Fund",
+          "ter": 0.03,
+          "aum_usd": 21198365492,
+          "match_reason": "same_index",
+          "ter_diff": null,
+          "url": "https://howtobuyetf.com/how-to-buy/wfspx"
+        }
+      ]
+    },
+    {
+      "sample_group": "asia_pacific_europe",
+      "ticker": "102110",
+      "name": "TIGER 200",
+      "domicile": "South Korea",
+      "tracking_index": null,
+      "matched_by_index": false,
+      "count": 5,
+      "alternatives": [
+        {
+          "ticker": "069500",
+          "slug": "069500",
+          "name": "KODEX 200",
+          "ter": null,
+          "aum_usd": 15822372499,
+          "match_reason": "category_region",
+          "ter_diff": null,
+          "url": "https://howtobuyetf.com/how-to-buy/069500"
+        },
+        {
+          "ticker": "488770",
+          "slug": "488770",
+          "name": "KODEX 머니마켓액티브",
+          "ter": null,
+          "aum_usd": 8573191849,
+          "match_reason": "category_region",
+          "ter_diff": null,
+          "url": "https://howtobuyetf.com/how-to-buy/488770"
+        },
+        {
+          "ticker": "396500",
+          "slug": "396500",
+          "name": "TIGER 반도체TOP10",
+          "ter": null,
+          "aum_usd": 5618555541,
+          "match_reason": "category_region",
+          "ter_diff": null,
+          "url": "https://howtobuyetf.com/how-to-buy/396500"
+        },
+        {
+          "ticker": "459580",
+          "slug": "459580",
+          "name": "KODEX CD금리액티브(합성)",
+          "ter": null,
+          "aum_usd": 5322589510,
+          "match_reason": "category_region",
+          "ter_diff": null,
+          "url": "https://howtobuyetf.com/how-to-buy/459580"
+        },
+        {
+          "ticker": "278530",
+          "slug": "278530",
+          "name": "KODEX 200TR",
+          "ter": null,
+          "aum_usd": 4719184734,
+          "match_reason": "category_region",
+          "ter_diff": null,
+          "url": "https://howtobuyetf.com/how-to-buy/278530"
+        }
+      ]
+    },
+    {
+      "sample_group": "asia_pacific_europe",
+      "ticker": "133690",
+      "name": "TIGER 미국나스닥100",
+      "domicile": "South Korea",
+      "tracking_index": null,
+      "matched_by_index": false,
+      "count": 5,
+      "alternatives": [
+        {
+          "ticker": "BKLC",
+          "slug": "bklc",
+          "name": "BNY Mellon US Large Cap Core Equity ETF",
+          "ter": 0,
+          "aum_usd": 6834474000,
+          "match_reason": "category_region",
+          "ter_diff": null,
+          "url": "https://howtobuyetf.com/how-to-buy/bklc"
+        },
+        {
+          "ticker": "KDVD",
+          "slug": "kdvd",
+          "name": "Gabelli ETFs Trust Keeley Dividend ETF",
+          "ter": 0,
+          "aum_usd": 5654000,
+          "match_reason": "category_region",
+          "ter_diff": null,
+          "url": "https://howtobuyetf.com/how-to-buy/kdvd"
+        },
+        {
+          "ticker": "SPYM",
+          "slug": "spym",
+          "name": "State Street SPDR Portfolio S&P 500 ETF",
+          "ter": 0.02,
+          "aum_usd": 183884870000,
+          "match_reason": "category_region",
+          "ter_diff": null,
+          "url": "https://howtobuyetf.com/how-to-buy/spym"
+        },
+        {
+          "ticker": "BBUS",
+          "slug": "bbus",
+          "name": "JPMorgan BetaBuilders U.S. Equity ETF",
+          "ter": 0.02,
+          "aum_usd": 9555051000,
+          "match_reason": "category_region",
+          "ter_diff": null,
+          "url": "https://howtobuyetf.com/how-to-buy/bbus"
+        },
+        {
+          "ticker": "BKTSX",
+          "slug": "bktsx",
+          "name": "iShares Total U.S. Stock Market Index Fund",
+          "ter": 0.02,
+          "aum_usd": 4286405788,
+          "match_reason": "category_region",
+          "ter_diff": null,
+          "url": "https://howtobuyetf.com/how-to-buy/bktsx"
+        }
+      ]
+    },
+    {
+      "sample_group": "asia_pacific_europe",
+      "ticker": "379800",
+      "name": "KODEX 미국S&P500",
+      "domicile": "South Korea",
+      "tracking_index": "S&P 500",
+      "matched_by_index": true,
+      "count": 5,
+      "alternatives": [
+        {
+          "ticker": "BSPGX",
+          "slug": "bspgx",
+          "name": "iShares S&P 500 Index Fund",
+          "ter": 0.01,
+          "aum_usd": 23693377088,
+          "match_reason": "same_index",
+          "ter_diff": null,
+          "url": "https://howtobuyetf.com/how-to-buy/bspgx"
+        },
+        {
+          "ticker": "SPYM",
+          "slug": "spym",
+          "name": "State Street SPDR Portfolio S&P 500 ETF",
+          "ter": 0.02,
+          "aum_usd": 183884870000,
+          "match_reason": "same_index",
+          "ter_diff": null,
+          "url": "https://howtobuyetf.com/how-to-buy/spym"
+        },
+        {
+          "ticker": "VOO",
+          "slug": "voo",
+          "name": "Vanguard S&P 500 ETF",
+          "ter": 0.03,
+          "aum_usd": 1000000000000,
+          "match_reason": "same_index",
+          "ter_diff": null,
+          "url": "https://howtobuyetf.com/how-to-buy/voo"
+        },
+        {
+          "ticker": "IVV",
+          "slug": "ivv",
+          "name": "iShares Core S&P 500 ETF",
+          "ter": 0.03,
+          "aum_usd": 879624432980,
+          "match_reason": "same_index",
+          "ter_diff": null,
+          "url": "https://howtobuyetf.com/how-to-buy/ivv"
+        },
+        {
+          "ticker": "WFSPX",
+          "slug": "wfspx",
+          "name": "iShares S&P 500 Index Fund",
+          "ter": 0.03,
+          "aum_usd": 21198365492,
+          "match_reason": "same_index",
+          "ter_diff": null,
+          "url": "https://howtobuyetf.com/how-to-buy/wfspx"
+        }
+      ]
+    },
+    {
+      "sample_group": "asia_pacific_europe",
+      "ticker": "CHSPI",
+      "name": "iShares Core SPI® ETF (CH)",
+      "domicile": "Switzerland",
+      "tracking_index": "SPI®",
+      "matched_by_index": true,
+      "count": 5,
+      "alternatives": [
+        {
+          "ticker": "CH0131872431",
+          "slug": "ch0131872431",
+          "name": "UBS Core SPI® ETF CHF dis",
+          "ter": 0.09,
+          "aum_usd": 2211840000,
+          "match_reason": "same_index",
+          "ter_diff": -0.01,
+          "url": "https://howtobuyetf.com/how-to-buy/ch0131872431"
+        },
+        {
+          "ticker": "CH1416135338",
+          "slug": "ch1416135338",
+          "name": "UBS Core SPI® ETF CHF acc",
+          "ter": 0.09,
+          "aum_usd": 554040000,
+          "match_reason": "same_index",
+          "ter_diff": -0.01,
+          "url": "https://howtobuyetf.com/how-to-buy/ch1416135338"
+        },
+        {
+          "ticker": "VGK",
+          "slug": "vgk",
+          "name": "Vanguard FTSE Europe ETF",
+          "ter": 0.06,
+          "aum_usd": 29600000000,
+          "match_reason": "category_region",
+          "ter_diff": -0.04,
+          "url": "https://howtobuyetf.com/how-to-buy/vgk"
+        },
+        {
+          "ticker": "STT6",
+          "slug": "stt6",
+          "name": "iShares STOXX Europe 600 UCITS ETF",
+          "ter": 0.07,
+          "aum_usd": 10284680,
+          "match_reason": "category_region",
+          "ter_diff": -0.03,
+          "url": "https://howtobuyetf.com/how-to-buy/stt6"
+        },
+        {
+          "ticker": "E600",
+          "slug": "e600",
+          "name": "iShares STOXX Europe 600 UCITS ETF",
+          "ter": 0.07,
+          "aum_usd": 2652393,
+          "match_reason": "category_region",
+          "ter_diff": -0.03,
+          "url": "https://howtobuyetf.com/how-to-buy/e600"
+        }
+      ]
+    },
+    {
+      "sample_group": "asia_pacific_europe",
+      "ticker": "FR0007054358",
+      "name": "Amundi EURO STOXX 50 II UCITS ETF Acc",
+      "domicile": "France",
+      "tracking_index": "EURO STOXX 50",
+      "matched_by_index": true,
+      "count": 5,
+      "alternatives": [
+        {
+          "ticker": "IE00B4K6B022",
+          "slug": "ie00b4k6b022",
+          "name": "HSBC EURO STOXX 50 UCITS ETF EUR",
+          "ter": 0.05,
+          "aum_usd": 1612440000,
+          "match_reason": "same_index",
+          "ter_diff": -0.15,
+          "url": "https://howtobuyetf.com/how-to-buy/ie00b4k6b022"
+        },
+        {
+          "ticker": "IE00B60SWX25",
+          "slug": "ie00b60swx25",
+          "name": "Invesco EURO STOXX 50 UCITS ETF",
+          "ter": 0.05,
+          "aum_usd": 1292760000,
+          "match_reason": "same_index",
+          "ter_diff": -0.15,
+          "url": "https://howtobuyetf.com/how-to-buy/ie00b60swx25"
+        },
+        {
+          "ticker": "IE000MWUQBJ0",
+          "slug": "ie000mwuqbj0",
+          "name": "HSBC Euro Stoxx 50 UCITS ETF EUR (Acc)",
+          "ter": 0.05,
+          "aum_usd": 632880000,
+          "match_reason": "same_index",
+          "ter_diff": -0.15,
+          "url": "https://howtobuyetf.com/how-to-buy/ie000mwuqbj0"
+        },
+        {
+          "ticker": "XS2427362145",
+          "slug": "xs2427362145",
+          "name": "WisdomTree Euro Stoxx 50",
+          "ter": 0.05,
+          "aum_usd": 100440000,
+          "match_reason": "same_index",
+          "ter_diff": -0.15,
+          "url": "https://howtobuyetf.com/how-to-buy/xs2427362145"
+        },
+        {
+          "ticker": "IE00B5B5TG76",
+          "slug": "ie00b5b5tg76",
+          "name": "Invesco EURO STOXX 50 UCITS ETF Dist",
+          "ter": 0.05,
+          "aum_usd": 43200000,
+          "match_reason": "same_index",
+          "ter_diff": -0.15,
+          "url": "https://howtobuyetf.com/how-to-buy/ie00b5b5tg76"
+        }
+      ]
+    },
+    {
+      "sample_group": "asia_pacific_europe",
+      "ticker": "FR0007052782",
+      "name": "Amundi CAC 40 UCITS ETF Dist",
+      "domicile": "France",
+      "tracking_index": "CAC 40®",
+      "matched_by_index": true,
+      "count": 5,
+      "alternatives": [
+        {
+          "ticker": "LU3046617802",
+          "slug": "lu3046617802",
+          "name": "Ossiam CAC 40 NR UCITS ETF 1C/A (EUR)",
+          "ter": 0.18,
+          "aum_usd": 28080000,
+          "match_reason": "same_index",
+          "ter_diff": -0.07,
+          "url": "https://howtobuyetf.com/how-to-buy/lu3046617802"
+        },
+        {
+          "ticker": "LU0322250985",
+          "slug": "lu0322250985",
+          "name": "Xtrackers CAC 40 UCITS ETF 1D",
+          "ter": 0.2,
+          "aum_usd": 131760000,
+          "match_reason": "same_index",
+          "ter_diff": -0.05,
+          "url": "https://howtobuyetf.com/how-to-buy/lu0322250985"
+        },
+        {
+          "ticker": "FR0013380607",
+          "slug": "fr0013380607",
+          "name": "Amundi CAC 40 UCITS ETF Acc",
+          "ter": 0.25,
+          "aum_usd": 1050840000,
+          "match_reason": "same_index",
+          "ter_diff": 0,
+          "url": "https://howtobuyetf.com/how-to-buy/fr0013380607"
+        },
+        {
+          "ticker": "FR001400ZGQ9",
+          "slug": "fr001400zgq9",
+          "name": "Amundi CAC 40 UCITS ETF S - Acc",
+          "ter": 0.25,
+          "aum_usd": 6480000,
+          "match_reason": "same_index",
+          "ter_diff": 0,
+          "url": "https://howtobuyetf.com/how-to-buy/fr001400zgq9"
+        },
+        {
+          "ticker": "GB00BNRRFY34",
+          "slug": "gb00bnrrfy34",
+          "name": "CoinShares Physical Staked Solana",
+          "ter": 0,
+          "aum_usd": 279720000,
+          "match_reason": "category_region",
+          "ter_diff": -0.25,
+          "url": "https://howtobuyetf.com/how-to-buy/gb00bnrrfy34"
+        }
+      ]
+    },
+    {
+      "sample_group": "asia_pacific_europe",
+      "ticker": "NL0011683594",
+      "name": "VanEck Morningstar Developed Markets Dividend Leaders UCITS ETF",
+      "domicile": "Netherlands",
+      "tracking_index": "Morningstar Developed Markets Large Cap Dividend Leaders Screened Select",
+      "matched_by_index": true,
+      "count": 5,
+      "alternatives": [
+        {
+          "ticker": "GGTL",
+          "slug": "ggtl",
+          "name": "Gabelli Global Technology Leaders ETF",
+          "ter": 0,
+          "aum_usd": 15123000,
+          "match_reason": "category_region",
+          "ter_diff": -0.38,
+          "url": "https://howtobuyetf.com/how-to-buy/ggtl"
+        },
+        {
+          "ticker": "GXLC",
+          "slug": "gxlc",
+          "name": "Global X Funds Global X U.S. 500 ETF",
+          "ter": 0.02,
+          "aum_usd": 4634000,
+          "match_reason": "category_region",
+          "ter_diff": -0.36,
+          "url": "https://howtobuyetf.com/how-to-buy/gxlc"
+        },
+        {
+          "ticker": "VEA",
+          "slug": "vea",
+          "name": "Vanguard FTSE Developed Markets ETF",
+          "ter": 0.03,
+          "aum_usd": 231600000000,
+          "match_reason": "category_region",
+          "ter_diff": -0.35,
+          "url": "https://howtobuyetf.com/how-to-buy/vea"
+        },
+        {
+          "ticker": "SPDW",
+          "slug": "spdw",
+          "name": "State Street SPDR Portfolio Developed World ex-US ETF",
+          "ter": 0.03,
+          "aum_usd": 40698830000,
+          "match_reason": "category_region",
+          "ter_diff": -0.35,
+          "url": "https://howtobuyetf.com/how-to-buy/spdw"
+        },
+        {
+          "ticker": "BKIE",
+          "slug": "bkie",
+          "name": "BNY Mellon International Equity ETF",
+          "ter": 0.04,
+          "aum_usd": 1325464000,
+          "match_reason": "category_region",
+          "ter_diff": -0.34,
+          "url": "https://howtobuyetf.com/how-to-buy/bkie"
+        }
+      ]
+    },
+    {
+      "sample_group": "asia_pacific_europe",
+      "ticker": "GB00B00FHZ82",
+      "name": "Gold Bullion Securities",
+      "domicile": "United Kingdom",
+      "tracking_index": "Gold",
+      "matched_by_index": true,
+      "count": 5,
+      "alternatives": [
+        {
+          "ticker": "DE000A0S9GB0",
+          "slug": "de000a0s9gb0",
+          "name": "Xetra-Gold",
+          "ter": 0,
+          "aum_usd": 22753440000,
+          "match_reason": "same_index",
+          "ter_diff": -0.4,
+          "url": "https://howtobuyetf.com/how-to-buy/de000a0s9gb0"
+        },
+        {
+          "ticker": "DE000EWG2LD7",
+          "slug": "de000ewg2ld7",
+          "name": "EUWAX Gold II",
+          "ter": 0,
+          "aum_usd": 4714200000,
+          "match_reason": "same_index",
+          "ter_diff": -0.4,
+          "url": "https://howtobuyetf.com/how-to-buy/de000ewg2ld7"
+        },
+        {
+          "ticker": "DE000EWG0LD1",
+          "slug": "de000ewg0ld1",
+          "name": "EUWAX Gold",
+          "ter": 0,
+          "aum_usd": 861840000,
+          "match_reason": "same_index",
+          "ter_diff": -0.4,
+          "url": "https://howtobuyetf.com/how-to-buy/de000ewg0ld1"
+        },
+        {
+          "ticker": "DE000TMG0LD6",
+          "slug": "de000tmg0ld6",
+          "name": "boerse.de Gold ETC",
+          "ter": 0,
+          "aum_usd": 150120000,
+          "match_reason": "same_index",
+          "ter_diff": -0.4,
+          "url": "https://howtobuyetf.com/how-to-buy/de000tmg0ld6"
+        },
+        {
+          "ticker": "IAUM",
+          "slug": "iaum",
+          "name": "iShares Gold Trust Micro",
+          "ter": 0.09,
+          "aum_usd": 8046647214,
+          "match_reason": "same_index",
+          "ter_diff": -0.31,
+          "url": "https://howtobuyetf.com/how-to-buy/iaum"
+        }
+      ]
+    }
+  ]
+}
