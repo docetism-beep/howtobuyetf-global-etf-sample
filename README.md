@@ -1,4 +1,8 @@
-# HowToBuyETF — Global ETF Sample Dataset (50 ETFs)
+<p align="center">
+  <img src="https://howtobuyetf.com/assets/etflogo.png" alt="HowToBuyETF logo" width="110" height="110">
+</p>
+
+<h1 align="center">HowToBuyETF — Global ETF Sample Dataset (50 ETFs)</h1>
 
 A clean, ready-to-inspect sample of the HowToBuyETF global ETF database: **20 US-listed ETFs**,
 **20 UCITS substitutes** for the same exposures, and **10 Asia-Pacific / European listings**.
